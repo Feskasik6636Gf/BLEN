@@ -1,0 +1,1022 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.146
+},
+{
+"word": "this",
+"start": 0.146,
+"end": 0.292
+},
+{
+"word": "school,",
+"start": 0.292,
+"end": 0.584
+},
+{
+"word": "every",
+"start": 0.839,
+"end": 1.113
+},
+{
+"word": "kid",
+"start": 1.113,
+"end": 1.313
+},
+{
+"word": "has",
+"start": 1.313,
+"end": 1.514
+},
+{
+"word": "a",
+"start": 1.514,
+"end": 1.678
+},
+{
+"word": "seat",
+"start": 1.678,
+"end": 1.824
+},
+{
+"word": "number.",
+"start": 1.824,
+"end": 2.098
+},
+{
+"word": "And",
+"start": 2.426,
+"end": 2.536
+},
+{
+"word": "seat",
+"start": 2.536,
+"end": 2.7
+},
+{
+"word": "thirteen",
+"start": 2.754,
+"end": 3.137
+},
+{
+"word": "is",
+"start": 3.137,
+"end": 3.502
+},
+{
+"word": "always",
+"start": 3.511,
+"end": 3.867
+},
+{
+"word": "empty.",
+"start": 3.867,
+"end": 4.214
+},
+{
+"word": "Nobody",
+"start": 4.615,
+"end": 4.834
+},
+{
+"word": "sits",
+"start": 4.834,
+"end": 5.089
+},
+{
+"word": "there.",
+"start": 5.089,
+"end": 5.363
+},
+{
+"word": "Not",
+"start": 5.6,
+"end": 5.746
+},
+{
+"word": "even",
+"start": 5.746,
+"end": 5.892
+},
+{
+"word": "when",
+"start": 5.892,
+"end": 6.056
+},
+{
+"word": "the",
+"start": 6.056,
+"end": 6.147
+},
+{
+"word": "classroom",
+"start": 6.147,
+"end": 6.439
+},
+{
+"word": "is",
+"start": 6.439,
+"end": 6.585
+},
+{
+"word": "overflowing.",
+"start": 6.585,
+"end": 7.078
+},
+{
+"word": "Every",
+"start": 7.442,
+"end": 7.661
+},
+{
+"word": "morning,",
+"start": 7.661,
+"end": 7.88
+},
+{
+"word": "the",
+"start": 8.099,
+"end": 8.172
+},
+{
+"word": "teacher",
+"start": 8.172,
+"end": 8.373
+},
+{
+"word": "calls",
+"start": 8.373,
+"end": 8.628
+},
+{
+"word": "the",
+"start": 8.628,
+"end": 8.81
+},
+{
+"word": "roll.",
+"start": 8.81,
+"end": 9.011
+},
+{
+"word": "Seat",
+"start": 9.358,
+"end": 9.431
+},
+{
+"word": "thirteen?",
+"start": 9.431,
+"end": 9.795
+},
+{
+"word": "The",
+"start": 10.087,
+"end": 10.178
+},
+{
+"word": "whole",
+"start": 10.178,
+"end": 10.379
+},
+{
+"word": "class",
+"start": 10.379,
+"end": 10.671
+},
+{
+"word": "whispers,",
+"start": 10.671,
+"end": 10.963
+},
+{
+"word": "present.",
+"start": 11.346,
+"end": 11.401
+},
+{
+"word": "Nobody",
+"start": 11.811,
+"end": 12.012
+},
+{
+"word": "knows",
+"start": 12.012,
+"end": 12.194
+},
+{
+"word": "why.",
+"start": 12.194,
+"end": 12.522
+},
+{
+"word": "I",
+"start": 12.778,
+"end": 12.906
+},
+{
+"word": "just",
+"start": 12.906,
+"end": 13.07
+},
+{
+"word": "moved",
+"start": 13.07,
+"end": 13.252
+},
+{
+"word": "here,",
+"start": 13.252,
+"end": 13.526
+},
+{
+"word": "so",
+"start": 13.58,
+"end": 13.799
+},
+{
+"word": "I",
+"start": 13.799,
+"end": 14.018
+},
+{
+"word": "got",
+"start": 14.018,
+"end": 14.146
+},
+{
+"word": "seat",
+"start": 14.146,
+"end": 14.328
+},
+{
+"word": "twelve.",
+"start": 14.328,
+"end": 14.602
+},
+{
+"word": "The",
+"start": 14.949,
+"end": 15.076
+},
+{
+"word": "first",
+"start": 15.076,
+"end": 15.24
+},
+{
+"word": "day,",
+"start": 15.24,
+"end": 15.496
+},
+{
+"word": "my",
+"start": 15.66,
+"end": 15.769
+},
+{
+"word": "chair",
+"start": 15.769,
+"end": 15.988
+},
+{
+"word": "kept",
+"start": 15.988,
+"end": 16.152
+},
+{
+"word": "sliding",
+"start": 16.152,
+"end": 16.554
+},
+{
+"word": "toward",
+"start": 16.554,
+"end": 16.791
+},
+{
+"word": "the",
+"start": 16.791,
+"end": 16.955
+},
+{
+"word": "empty",
+"start": 16.955,
+"end": 17.137
+},
+{
+"word": "desk.",
+"start": 17.137,
+"end": 17.466
+},
+{
+"word": "Tarasic",
+"start": 17.867,
+"end": 18.141
+},
+{
+"word": "whispered,",
+"start": 18.141,
+"end": 18.396
+},
+{
+"word": "don't",
+"start": 18.633,
+"end": 18.761
+},
+{
+"word": "look",
+"start": 18.761,
+"end": 18.907
+},
+{
+"word": "at",
+"start": 18.907,
+"end": 19.089
+},
+{
+"word": "it.",
+"start": 19.089,
+"end": 19.253
+},
+{
+"word": "It",
+"start": 19.418,
+"end": 19.527
+},
+{
+"word": "looks",
+"start": 19.527,
+"end": 19.691
+},
+{
+"word": "back.",
+"start": 19.691,
+"end": 20.001
+},
+{
+"word": "At",
+"start": 20.293,
+"end": 20.421
+},
+{
+"word": "lunch,",
+"start": 20.421,
+"end": 20.658
+},
+{
+"word": "I",
+"start": 20.859,
+"end": 21.005
+},
+{
+"word": "found",
+"start": 21.005,
+"end": 21.15
+},
+{
+"word": "a",
+"start": 21.15,
+"end": 21.333
+},
+{
+"word": "note",
+"start": 21.333,
+"end": 21.479
+},
+{
+"word": "on",
+"start": 21.479,
+"end": 21.716
+},
+{
+"word": "desk",
+"start": 21.716,
+"end": 21.862
+},
+{
+"word": "thirteen.",
+"start": 21.862,
+"end": 22.3
+},
+{
+"word": "Your",
+"start": 22.61,
+"end": 22.719
+},
+{
+"word": "shoelace",
+"start": 22.719,
+"end": 23.029
+},
+{
+"word": "is",
+"start": 23.029,
+"end": 23.175
+},
+{
+"word": "untied.",
+"start": 23.175,
+"end": 23.467
+},
+{
+"word": "It",
+"start": 23.759,
+"end": 23.868
+},
+{
+"word": "was.",
+"start": 23.868,
+"end": 24.106
+},
+{
+"word": "I",
+"start": 24.489,
+"end": 24.598
+},
+{
+"word": "wrote",
+"start": 24.598,
+"end": 24.726
+},
+{
+"word": "back,",
+"start": 24.726,
+"end": 24.945
+},
+{
+"word": "who",
+"start": 25.091,
+"end": 25.236
+},
+{
+"word": "are",
+"start": 25.236,
+"end": 25.401
+},
+{
+"word": "you?",
+"start": 25.401,
+"end": 25.638
+},
+{
+"word": "By",
+"start": 25.765,
+"end": 25.93
+},
+{
+"word": "morning,",
+"start": 25.93,
+"end": 26.203
+},
+{
+"word": "there",
+"start": 26.422,
+"end": 26.513
+},
+{
+"word": "was",
+"start": 26.513,
+"end": 26.623
+},
+{
+"word": "an",
+"start": 26.623,
+"end": 26.732
+},
+{
+"word": "answer.",
+"start": 26.732,
+"end": 27.042
+},
+{
+"word": "I",
+"start": 27.352,
+"end": 27.371
+},
+{
+"word": "used",
+"start": 27.371,
+"end": 27.535
+},
+{
+"word": "to",
+"start": 27.535,
+"end": 27.699
+},
+{
+"word": "be",
+"start": 27.699,
+"end": 27.881
+},
+{
+"word": "seat",
+"start": 27.881,
+"end": 27.991
+},
+{
+"word": "twelve.",
+"start": 27.991,
+"end": 28.337
+},
+{
+"word": "Every",
+"start": 28.739,
+"end": 28.921
+},
+{
+"word": "day,",
+"start": 28.921,
+"end": 29.14
+},
+{
+"word": "we",
+"start": 29.213,
+"end": 29.304
+},
+{
+"word": "traded",
+"start": 29.304,
+"end": 29.56
+},
+{
+"word": "notes.",
+"start": 29.56,
+"end": 29.851
+},
+{
+"word": "He",
+"start": 30.198,
+"end": 30.271
+},
+{
+"word": "told",
+"start": 30.271,
+"end": 30.417
+},
+{
+"word": "me",
+"start": 30.417,
+"end": 30.599
+},
+{
+"word": "nobody",
+"start": 30.599,
+"end": 30.855
+},
+{
+"word": "had",
+"start": 30.855,
+"end": 31.074
+},
+{
+"word": "talked",
+"start": 31.074,
+"end": 31.274
+},
+{
+"word": "to",
+"start": 31.274,
+"end": 31.402
+},
+{
+"word": "him",
+"start": 31.402,
+"end": 31.511
+},
+{
+"word": "in",
+"start": 31.511,
+"end": 31.657
+},
+{
+"word": "years.",
+"start": 31.657,
+"end": 32.004
+},
+{
+"word": "He",
+"start": 32.369,
+"end": 32.478
+},
+{
+"word": "told",
+"start": 32.478,
+"end": 32.606
+},
+{
+"word": "me",
+"start": 32.606,
+"end": 32.734
+},
+{
+"word": "jokes.",
+"start": 32.734,
+"end": 32.989
+},
+{
+"word": "He",
+"start": 33.299,
+"end": 33.39
+},
+{
+"word": "told",
+"start": 33.39,
+"end": 33.518
+},
+{
+"word": "me",
+"start": 33.518,
+"end": 33.627
+},
+{
+"word": "what",
+"start": 33.627,
+"end": 33.719
+},
+{
+"word": "the",
+"start": 33.719,
+"end": 33.846
+},
+{
+"word": "teacher",
+"start": 33.846,
+"end": 34.047
+},
+{
+"word": "hated.",
+"start": 34.047,
+"end": 34.302
+},
+{
+"word": "Then,",
+"start": 34.704,
+"end": 34.849
+},
+{
+"word": "one",
+"start": 35.16,
+"end": 35.269
+},
+{
+"word": "note",
+"start": 35.269,
+"end": 35.47
+},
+{
+"word": "changed.",
+"start": 35.47,
+"end": 35.834
+},
+{
+"word": "Tomorrow,",
+"start": 36.245,
+"end": 36.263
+},
+{
+"word": "don't",
+"start": 36.591,
+"end": 36.719
+},
+{
+"word": "say",
+"start": 36.719,
+"end": 36.92
+},
+{
+"word": "present.",
+"start": 36.92,
+"end": 37.23
+},
+{
+"word": "I",
+"start": 37.595,
+"end": 37.722
+},
+{
+"word": "laughed.",
+"start": 37.722,
+"end": 37.978
+},
+{
+"word": "That",
+"start": 38.343,
+"end": 38.452
+},
+{
+"word": "night,",
+"start": 38.452,
+"end": 38.689
+},
+{
+"word": "I",
+"start": 38.926,
+"end": 39.072
+},
+{
+"word": "couldn't",
+"start": 39.072,
+"end": 39.291
+},
+{
+"word": "sleep.",
+"start": 39.291,
+"end": 39.547
+},
+{
+"word": "In",
+"start": 39.875,
+"end": 39.948
+},
+{
+"word": "the",
+"start": 39.948,
+"end": 40.057
+},
+{
+"word": "morning,",
+"start": 40.057,
+"end": 40.24
+},
+{
+"word": "the",
+"start": 40.495,
+"end": 40.586
+},
+{
+"word": "teacher",
+"start": 40.586,
+"end": 40.842
+},
+{
+"word": "called",
+"start": 40.842,
+"end": 41.061
+},
+{
+"word": "the",
+"start": 41.061,
+"end": 41.188
+},
+{
+"word": "roll.",
+"start": 41.188,
+"end": 41.389
+},
+{
+"word": "Seat",
+"start": 41.79,
+"end": 41.827
+},
+{
+"word": "twelve?",
+"start": 41.827,
+"end": 42.1
+},
+{
+"word": "Everyone",
+"start": 42.392,
+"end": 42.648
+},
+{
+"word": "looked",
+"start": 42.648,
+"end": 42.903
+},
+{
+"word": "at",
+"start": 42.903,
+"end": 43.031
+},
+{
+"word": "me.",
+"start": 43.031,
+"end": 43.177
+},
+{
+"word": "I",
+"start": 43.414,
+"end": 43.505
+},
+{
+"word": "stayed",
+"start": 43.505,
+"end": 43.687
+},
+{
+"word": "silent.",
+"start": 43.687,
+"end": 44.07
+},
+{
+"word": "Seat",
+"start": 44.472,
+"end": 44.563
+},
+{
+"word": "twelve?",
+"start": 44.563,
+"end": 45.019
+},
+{
+"word": "She",
+"start": 45.274,
+"end": 45.42
+},
+{
+"word": "repeated,",
+"start": 45.42,
+"end": 45.73
+},
+{
+"word": "her",
+"start": 45.949,
+"end": 46.059
+},
+{
+"word": "smile",
+"start": 46.059,
+"end": 46.332
+},
+{
+"word": "stretching.",
+"start": 46.332,
+"end": 46.715
+},
+{
+"word": "My",
+"start": 47.098,
+"end": 47.208
+},
+{
+"word": "chair",
+"start": 47.208,
+"end": 47.463
+},
+{
+"word": "slid",
+"start": 47.463,
+"end": 47.737
+},
+{
+"word": "backward.",
+"start": 47.737,
+"end": 48.12
+},
+{
+"word": "The",
+"start": 48.412,
+"end": 48.521
+},
+{
+"word": "desk",
+"start": 48.521,
+"end": 48.704
+},
+{
+"word": "thirteen",
+"start": 48.731,
+"end": 49.141
+},
+{
+"word": "lit",
+"start": 49.141,
+"end": 49.397
+},
+{
+"word": "up",
+"start": 49.397,
+"end": 49.543
+},
+{
+"word": "with",
+"start": 49.543,
+"end": 49.67
+},
+{
+"word": "a",
+"start": 49.67,
+"end": 49.78
+},
+{
+"word": "note.",
+"start": 49.78,
+"end": 49.944
+},
+{
+"word": "Good",
+"start": 50.236,
+"end": 50.327
+},
+{
+"word": "luck.",
+"start": 50.327,
+"end": 50.564
+},
+{
+"word": "My",
+"start": 50.856,
+"end": 50.984
+},
+{
+"word": "hands",
+"start": 50.984,
+"end": 51.294
+},
+{
+"word": "turned",
+"start": 51.294,
+"end": 51.531
+},
+{
+"word": "see-through.",
+"start": 51.531,
+"end": 52.005
+},
+{
+"word": "A",
+"start": 52.215,
+"end": 52.37
+},
+{
+"word": "new",
+"start": 52.37,
+"end": 52.552
+},
+{
+"word": "boy",
+"start": 52.552,
+"end": 52.735
+},
+{
+"word": "appeared",
+"start": 52.735,
+"end": 52.972
+},
+{
+"word": "in",
+"start": 52.972,
+"end": 53.1
+},
+{
+"word": "my",
+"start": 53.1,
+"end": 53.227
+},
+{
+"word": "chair,",
+"start": 53.227,
+"end": 53.537
+},
+{
+"word": "smiling.",
+"start": 53.756,
+"end": 54.012
+},
+{
+"word": "The",
+"start": 54.358,
+"end": 54.431
+},
+{
+"word": "class",
+"start": 54.431,
+"end": 54.687
+},
+{
+"word": "whispered,",
+"start": 54.687,
+"end": 55.033
+},
+{
+"word": "all",
+"start": 55.289,
+"end": 55.362
+},
+{
+"word": "together",
+"start": 55.362,
+"end": 55.653
+},
+{
+"word": "in",
+"start": 55.927,
+"end": 56.018
+},
+{
+"word": "my",
+"start": 56.018,
+"end": 56.255
+},
+{
+"word": "voice,",
+"start": 56.255,
+"end": 56.565
+},
+{
+"word": "present.",
+"start": 56.821,
+"end": 56.93
+}
+]
