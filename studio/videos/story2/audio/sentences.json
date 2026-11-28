@@ -1,0 +1,453 @@
+[
+ {
+  "text": "In this town, every kid gets an egg on their tenth birthday, and nobody knows what will hatch.",
+  "start": 0.0,
+  "end": 4.226,
+  "startFrame": 0,
+  "endFrame": 127,
+  "words": [
+   0,
+   17
+  ]
+ },
+ {
+  "text": "You must carry it everywhere for thirty days.",
+  "start": 4.577,
+  "end": 6.496,
+  "startFrame": 137,
+  "endFrame": 195,
+  "words": [
+   18,
+   25
+  ]
+ },
+ {
+  "text": "Keep it warm.",
+  "start": 6.846,
+  "end": 7.363,
+  "startFrame": 205,
+  "endFrame": 221,
+  "words": [
+   26,
+   28
+  ]
+ },
+ {
+  "text": "Tarasic's egg is sparkly purple.",
+  "start": 7.714,
+  "end": 9.079,
+  "startFrame": 231,
+  "endFrame": 272,
+  "words": [
+   29,
+   33
+  ]
+ },
+ {
+  "text": "He named it Nugget and sleeps with it in his hoodie.",
+  "start": 9.448,
+  "end": 11.404,
+  "startFrame": 283,
+  "endFrame": 342,
+  "words": [
+   34,
+   44
+  ]
+ },
+ {
+  "text": "Mine is plain gray, and Dad says it looks like a rock.",
+  "start": 11.737,
+  "end": 14.043,
+  "startFrame": 352,
+  "endFrame": 421,
+  "words": [
+   45,
+   56
+  ]
+ },
+ {
+  "text": "Every night I whisper to it.",
+  "start": 14.339,
+  "end": 15.593,
+  "startFrame": 430,
+  "endFrame": 468,
+  "words": [
+   57,
+   62
+  ]
+ },
+ {
+  "text": "Please be something cool.",
+  "start": 15.833,
+  "end": 16.811,
+  "startFrame": 475,
+  "endFrame": 504,
+  "words": [
+   63,
+   66
+  ]
+ },
+ {
+  "text": "On day ten, Tarasic's egg hatched into a blue dragon the size of a loaf of bread.",
+  "start": 17.162,
+  "end": 21.093,
+  "startFrame": 515,
+  "endFrame": 633,
+  "words": [
+   67,
+   83
+  ]
+ },
+ {
+  "text": "Then Maya's hatched into a dolphin that swam through the air.",
+  "start": 21.388,
+  "end": 23.972,
+  "startFrame": 642,
+  "endFrame": 719,
+  "words": [
+   84,
+   94
+  ]
+ },
+ {
+  "text": "By day twenty-five, every kid had a creature.",
+  "start": 24.138,
+  "end": 26.278,
+  "startFrame": 724,
+  "endFrame": 788,
+  "words": [
+   95,
+   102
+  ]
+ },
+ {
+  "text": "Mine stayed a rock.",
+  "start": 26.573,
+  "end": 27.533,
+  "startFrame": 797,
+  "endFrame": 826,
+  "words": [
+   103,
+   106
+  ]
+ },
+ {
+  "text": "Then I noticed something strange.",
+  "start": 27.948,
+  "end": 29.332,
+  "startFrame": 838,
+  "endFrame": 880,
+  "words": [
+   107,
+   111
+  ]
+ },
+ {
+  "text": "The creatures copied their kids.",
+  "start": 29.683,
+  "end": 31.252,
+  "startFrame": 890,
+  "endFrame": 938,
+  "words": [
+   112,
+   116
+  ]
+ },
+ {
+  "text": "Nugget bragged exactly like Tarasic.",
+  "start": 31.667,
+  "end": 33.346,
+  "startFrame": 950,
+  "endFrame": 1000,
+  "words": [
+   117,
+   121
+  ]
+ },
+ {
+  "text": "Maya's dolphin giggled in her laugh.",
+  "start": 33.734,
+  "end": 35.173,
+  "startFrame": 1012,
+  "endFrame": 1055,
+  "words": [
+   122,
+   127
+  ]
+ },
+ {
+  "text": "And the kids?",
+  "start": 35.468,
+  "end": 35.874,
+  "startFrame": 1064,
+  "endFrame": 1076,
+  "words": [
+   128,
+   130
+  ]
+ },
+ {
+  "text": "Maya stopped laughing.",
+  "start": 36.289,
+  "end": 37.157,
+  "startFrame": 1089,
+  "endFrame": 1115,
+  "words": [
+   131,
+   133
+  ]
+ },
+ {
+  "text": "Tarasic stopped talking.",
+  "start": 37.526,
+  "end": 38.485,
+  "startFrame": 1126,
+  "endFrame": 1155,
+  "words": [
+   134,
+   136
+  ]
+ },
+ {
+  "text": "Nugget talked for him.",
+  "start": 38.901,
+  "end": 39.731,
+  "startFrame": 1167,
+  "endFrame": 1192,
+  "words": [
+   137,
+   140
+  ]
+ },
+ {
+  "text": "The adults just smiled.",
+  "start": 39.916,
+  "end": 41.041,
+  "startFrame": 1197,
+  "endFrame": 1231,
+  "words": [
+   141,
+   144
+  ]
+ },
+ {
+  "text": "They grow up so fast.",
+  "start": 41.392,
+  "end": 42.591,
+  "startFrame": 1242,
+  "endFrame": 1278,
+  "words": [
+   145,
+   149
+  ]
+ },
+ {
+  "text": "Day thirty, I sat alone, holding my gray egg.",
+  "start": 42.924,
+  "end": 45.156,
+  "startFrame": 1288,
+  "endFrame": 1355,
+  "words": [
+   150,
+   158
+  ]
+ },
+ {
+  "text": "A tear dropped on it.",
+  "start": 45.415,
+  "end": 46.356,
+  "startFrame": 1362,
+  "endFrame": 1391,
+  "words": [
+   159,
+   163
+  ]
+ },
+ {
+  "text": "Crack!",
+  "start": 46.596,
+  "end": 46.707,
+  "startFrame": 1398,
+  "endFrame": 1401,
+  "words": [
+   164,
+   164
+  ]
+ },
+ {
+  "text": "A tiny hand pushed through the shell.",
+  "start": 47.057,
+  "end": 48.607,
+  "startFrame": 1412,
+  "endFrame": 1458,
+  "words": [
+   165,
+   171
+  ]
+ },
+ {
+  "text": "Out stepped a boy with my freckles, my crooked tooth, and my yellow socks.",
+  "start": 48.801,
+  "end": 52.317,
+  "startFrame": 1464,
+  "endFrame": 1570,
+  "words": [
+   172,
+   185
+  ]
+ },
+ {
+  "text": "He smiled at me.",
+  "start": 52.686,
+  "end": 53.387,
+  "startFrame": 1581,
+  "endFrame": 1602,
+  "words": [
+   186,
+   189
+  ]
+ },
+ {
+  "text": "Thanks for keeping me warm, he said in my voice.",
+  "start": 53.59,
+  "end": 55.343,
+  "startFrame": 1608,
+  "endFrame": 1660,
+  "words": [
+   190,
+   199
+  ]
+ },
+ {
+  "text": "He ran downstairs.",
+  "start": 55.675,
+  "end": 56.321,
+  "startFrame": 1670,
+  "endFrame": 1690,
+  "words": [
+   200,
+   202
+  ]
+ },
+ {
+  "text": "Mom!",
+  "start": 56.736,
+  "end": 56.958,
+  "startFrame": 1702,
+  "endFrame": 1709,
+  "words": [
+   203,
+   203
+  ]
+ },
+ {
+  "text": "Dad!",
+  "start": 57.179,
+  "end": 57.382,
+  "startFrame": 1715,
+  "endFrame": 1721,
+  "words": [
+   204,
+   204
+  ]
+ },
+ {
+  "text": "I'm hungry!",
+  "start": 57.567,
+  "end": 57.991,
+  "startFrame": 1727,
+  "endFrame": 1740,
+  "words": [
+   205,
+   206
+  ]
+ },
+ {
+  "text": "They hugged him so hard.",
+  "start": 58.36,
+  "end": 59.597,
+  "startFrame": 1751,
+  "endFrame": 1788,
+  "words": [
+   207,
+   211
+  ]
+ },
+ {
+  "text": "I screamed.",
+  "start": 59.855,
+  "end": 60.372,
+  "startFrame": 1796,
+  "endFrame": 1811,
+  "words": [
+   212,
+   213
+  ]
+ },
+ {
+  "text": "Nothing came out.",
+  "start": 60.787,
+  "end": 61.396,
+  "startFrame": 1824,
+  "endFrame": 1842,
+  "words": [
+   214,
+   216
+  ]
+ },
+ {
+  "text": "My body felt smooth, round, cold.",
+  "start": 61.617,
+  "end": 63.721,
+  "startFrame": 1849,
+  "endFrame": 1912,
+  "words": [
+   217,
+   222
+  ]
+ },
+ {
+  "text": "Mom picked me up gently and set me on the shelf.",
+  "start": 64.127,
+  "end": 66.009,
+  "startFrame": 1924,
+  "endFrame": 1980,
+  "words": [
+   223,
+   233
+  ]
+ },
+ {
+  "text": "Don't touch the rock, she told him.",
+  "start": 66.341,
+  "end": 67.799,
+  "startFrame": 1990,
+  "endFrame": 2034,
+  "words": [
+   234,
+   240
+  ]
+ },
+ {
+  "text": "Next spring, a new kid walked past, holding his own gray egg.",
+  "start": 68.058,
+  "end": 70.789,
+  "startFrame": 2042,
+  "endFrame": 2124,
+  "words": [
+   241,
+   252
+  ]
+ },
+ {
+  "text": "He whispered to it, please be something cool.",
+  "start": 71.066,
+  "end": 72.837,
+  "startFrame": 2132,
+  "endFrame": 2185,
+  "words": [
+   253,
+   260
+  ]
+ }
+]

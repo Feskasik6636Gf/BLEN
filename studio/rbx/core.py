@@ -1,3 +1,4 @@
+import os
 """Scene, material, primitive, keyframe and camera helpers."""
 import math
 import bmesh
@@ -54,7 +55,7 @@ def setup_render(f0, f1, res=(1080, 1920), samples=24, pct=100, blur=True):
     ee = sc.eevee
     ee.taa_render_samples = samples
     ee.taa_samples = 8
-    ee.use_raytracing = True
+    ee.use_raytracing = not os.environ.get('STORY_NORT')
     ee.use_shadows = True
     try:
         ee.ray_tracing_options.resolution_scale = "2"

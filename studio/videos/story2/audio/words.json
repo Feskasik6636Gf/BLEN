@@ -1,0 +1,1307 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.166
+},
+{
+"word": "this",
+"start": 0.166,
+"end": 0.314
+},
+{
+"word": "town,",
+"start": 0.314,
+"end": 0.609
+},
+{
+"word": "every",
+"start": 0.812,
+"end": 1.107
+},
+{
+"word": "kid",
+"start": 1.107,
+"end": 1.292
+},
+{
+"word": "gets",
+"start": 1.292,
+"end": 1.476
+},
+{
+"word": "an",
+"start": 1.476,
+"end": 1.624
+},
+{
+"word": "egg",
+"start": 1.624,
+"end": 1.808
+},
+{
+"word": "on",
+"start": 1.808,
+"end": 1.956
+},
+{
+"word": "their",
+"start": 1.956,
+"end": 2.067
+},
+{
+"word": "tenth",
+"start": 2.067,
+"end": 2.362
+},
+{
+"word": "birthday,",
+"start": 2.464,
+"end": 2.657
+},
+{
+"word": "and",
+"start": 2.805,
+"end": 2.971
+},
+{
+"word": "nobody",
+"start": 2.971,
+"end": 3.248
+},
+{
+"word": "knows",
+"start": 3.248,
+"end": 3.598
+},
+{
+"word": "what",
+"start": 3.598,
+"end": 3.838
+},
+{
+"word": "will",
+"start": 3.838,
+"end": 3.986
+},
+{
+"word": "hatch.",
+"start": 3.986,
+"end": 4.226
+},
+{
+"word": "You",
+"start": 4.577,
+"end": 4.669
+},
+{
+"word": "must",
+"start": 4.669,
+"end": 4.798
+},
+{
+"word": "carry",
+"start": 4.835,
+"end": 5.075
+},
+{
+"word": "it",
+"start": 5.075,
+"end": 5.278
+},
+{
+"word": "everywhere",
+"start": 5.278,
+"end": 5.555
+},
+{
+"word": "for",
+"start": 5.555,
+"end": 5.887
+},
+{
+"word": "thirty",
+"start": 5.924,
+"end": 6.219
+},
+{
+"word": "days.",
+"start": 6.219,
+"end": 6.496
+},
+{
+"word": "Keep",
+"start": 6.846,
+"end": 6.976
+},
+{
+"word": "it",
+"start": 6.976,
+"end": 7.086
+},
+{
+"word": "warm.",
+"start": 7.086,
+"end": 7.363
+},
+{
+"word": "Tarasic's",
+"start": 7.714,
+"end": 8.064
+},
+{
+"word": "egg",
+"start": 8.064,
+"end": 8.212
+},
+{
+"word": "is",
+"start": 8.212,
+"end": 8.378
+},
+{
+"word": "sparkly",
+"start": 8.378,
+"end": 8.839
+},
+{
+"word": "purple.",
+"start": 8.839,
+"end": 9.079
+},
+{
+"word": "He",
+"start": 9.448,
+"end": 9.541
+},
+{
+"word": "named",
+"start": 9.541,
+"end": 9.67
+},
+{
+"word": "it",
+"start": 9.67,
+"end": 9.91
+},
+{
+"word": "Nugget",
+"start": 9.91,
+"end": 10.15
+},
+{
+"word": "and",
+"start": 10.15,
+"end": 10.371
+},
+{
+"word": "sleeps",
+"start": 10.371,
+"end": 10.574
+},
+{
+"word": "with",
+"start": 10.574,
+"end": 10.759
+},
+{
+"word": "it",
+"start": 10.759,
+"end": 10.869
+},
+{
+"word": "in",
+"start": 10.869,
+"end": 10.962
+},
+{
+"word": "his",
+"start": 10.962,
+"end": 11.091
+},
+{
+"word": "hoodie.",
+"start": 11.091,
+"end": 11.404
+},
+{
+"word": "Mine",
+"start": 11.737,
+"end": 11.755
+},
+{
+"word": "is",
+"start": 11.755,
+"end": 12.013
+},
+{
+"word": "plain",
+"start": 12.013,
+"end": 12.309
+},
+{
+"word": "gray,",
+"start": 12.309,
+"end": 12.586
+},
+{
+"word": "and",
+"start": 12.788,
+"end": 12.973
+},
+{
+"word": "Dad",
+"start": 12.973,
+"end": 13.158
+},
+{
+"word": "says",
+"start": 13.158,
+"end": 13.342
+},
+{
+"word": "it",
+"start": 13.342,
+"end": 13.471
+},
+{
+"word": "looks",
+"start": 13.471,
+"end": 13.582
+},
+{
+"word": "like",
+"start": 13.582,
+"end": 13.711
+},
+{
+"word": "a",
+"start": 13.711,
+"end": 13.84
+},
+{
+"word": "rock.",
+"start": 13.84,
+"end": 14.043
+},
+{
+"word": "Every",
+"start": 14.339,
+"end": 14.56
+},
+{
+"word": "night",
+"start": 14.56,
+"end": 14.763
+},
+{
+"word": "I",
+"start": 14.809,
+"end": 15.021
+},
+{
+"word": "whisper",
+"start": 15.021,
+"end": 15.187
+},
+{
+"word": "to",
+"start": 15.187,
+"end": 15.427
+},
+{
+"word": "it.",
+"start": 15.427,
+"end": 15.593
+},
+{
+"word": "Please",
+"start": 15.833,
+"end": 16.018
+},
+{
+"word": "be",
+"start": 16.018,
+"end": 16.221
+},
+{
+"word": "something",
+"start": 16.313,
+"end": 16.461
+},
+{
+"word": "cool.",
+"start": 16.461,
+"end": 16.811
+},
+{
+"word": "On",
+"start": 17.162,
+"end": 17.291
+},
+{
+"word": "day",
+"start": 17.291,
+"end": 17.439
+},
+{
+"word": "ten,",
+"start": 17.439,
+"end": 17.734
+},
+{
+"word": "Tarasic's",
+"start": 18.029,
+"end": 18.417
+},
+{
+"word": "egg",
+"start": 18.417,
+"end": 18.583
+},
+{
+"word": "hatched",
+"start": 18.583,
+"end": 18.86
+},
+{
+"word": "into",
+"start": 18.86,
+"end": 19.137
+},
+{
+"word": "a",
+"start": 19.137,
+"end": 19.266
+},
+{
+"word": "blue",
+"start": 19.266,
+"end": 19.543
+},
+{
+"word": "dragon",
+"start": 19.543,
+"end": 19.856
+},
+{
+"word": "the",
+"start": 19.856,
+"end": 20.059
+},
+{
+"word": "size",
+"start": 20.059,
+"end": 20.299
+},
+{
+"word": "of",
+"start": 20.299,
+"end": 20.447
+},
+{
+"word": "a",
+"start": 20.447,
+"end": 20.539
+},
+{
+"word": "loaf",
+"start": 20.539,
+"end": 20.65
+},
+{
+"word": "of",
+"start": 20.65,
+"end": 20.834
+},
+{
+"word": "bread.",
+"start": 20.834,
+"end": 21.093
+},
+{
+"word": "Then",
+"start": 21.388,
+"end": 21.646
+},
+{
+"word": "Maya's",
+"start": 21.923,
+"end": 22.126
+},
+{
+"word": "hatched",
+"start": 22.126,
+"end": 22.274
+},
+{
+"word": "into",
+"start": 22.274,
+"end": 22.551
+},
+{
+"word": "a",
+"start": 22.551,
+"end": 22.698
+},
+{
+"word": "dolphin",
+"start": 22.698,
+"end": 22.993
+},
+{
+"word": "that",
+"start": 22.993,
+"end": 23.178
+},
+{
+"word": "swam",
+"start": 23.178,
+"end": 23.492
+},
+{
+"word": "through",
+"start": 23.492,
+"end": 23.658
+},
+{
+"word": "the",
+"start": 23.658,
+"end": 23.769
+},
+{
+"word": "air.",
+"start": 23.769,
+"end": 23.972
+},
+{
+"word": "By",
+"start": 24.138,
+"end": 24.304
+},
+{
+"word": "day",
+"start": 24.304,
+"end": 24.488
+},
+{
+"word": "twenty-five,",
+"start": 24.488,
+"end": 24.968
+},
+{
+"word": "every",
+"start": 25.3,
+"end": 25.485
+},
+{
+"word": "kid",
+"start": 25.512,
+"end": 25.706
+},
+{
+"word": "had",
+"start": 25.706,
+"end": 25.872
+},
+{
+"word": "a",
+"start": 25.872,
+"end": 26.02
+},
+{
+"word": "creature.",
+"start": 26.02,
+"end": 26.278
+},
+{
+"word": "Mine",
+"start": 26.573,
+"end": 26.758
+},
+{
+"word": "stayed",
+"start": 26.887,
+"end": 27.201
+},
+{
+"word": "a",
+"start": 27.201,
+"end": 27.312
+},
+{
+"word": "rock.",
+"start": 27.312,
+"end": 27.533
+},
+{
+"word": "Then",
+"start": 27.948,
+"end": 27.985
+},
+{
+"word": "I",
+"start": 28.151,
+"end": 28.336
+},
+{
+"word": "noticed",
+"start": 28.336,
+"end": 28.52
+},
+{
+"word": "something",
+"start": 28.52,
+"end": 28.834
+},
+{
+"word": "strange.",
+"start": 28.834,
+"end": 29.332
+},
+{
+"word": "The",
+"start": 29.683,
+"end": 29.775
+},
+{
+"word": "creatures",
+"start": 29.775,
+"end": 30.126
+},
+{
+"word": "copied",
+"start": 30.246,
+"end": 30.679
+},
+{
+"word": "their",
+"start": 30.679,
+"end": 30.901
+},
+{
+"word": "kids.",
+"start": 30.901,
+"end": 31.252
+},
+{
+"word": "Nugget",
+"start": 31.667,
+"end": 31.814
+},
+{
+"word": "bragged",
+"start": 31.814,
+"end": 32.128
+},
+{
+"word": "exactly",
+"start": 32.128,
+"end": 32.589
+},
+{
+"word": "like",
+"start": 32.589,
+"end": 32.903
+},
+{
+"word": "Tarasic.",
+"start": 32.903,
+"end": 33.346
+},
+{
+"word": "Maya's",
+"start": 33.734,
+"end": 33.937
+},
+{
+"word": "dolphin",
+"start": 33.937,
+"end": 34.232
+},
+{
+"word": "giggled",
+"start": 34.315,
+"end": 34.656
+},
+{
+"word": "in",
+"start": 34.656,
+"end": 34.804
+},
+{
+"word": "her",
+"start": 34.804,
+"end": 34.915
+},
+{
+"word": "laugh.",
+"start": 34.915,
+"end": 35.173
+},
+{
+"word": "And",
+"start": 35.468,
+"end": 35.579
+},
+{
+"word": "the",
+"start": 35.579,
+"end": 35.671
+},
+{
+"word": "kids?",
+"start": 35.671,
+"end": 35.874
+},
+{
+"word": "Maya",
+"start": 36.289,
+"end": 36.474
+},
+{
+"word": "stopped",
+"start": 36.474,
+"end": 36.806
+},
+{
+"word": "laughing.",
+"start": 36.806,
+"end": 37.157
+},
+{
+"word": "Tarasic",
+"start": 37.526,
+"end": 37.84
+},
+{
+"word": "stopped",
+"start": 37.84,
+"end": 38.098
+},
+{
+"word": "talking.",
+"start": 38.098,
+"end": 38.485
+},
+{
+"word": "Nugget",
+"start": 38.901,
+"end": 39.067
+},
+{
+"word": "talked",
+"start": 39.067,
+"end": 39.288
+},
+{
+"word": "for",
+"start": 39.334,
+"end": 39.565
+},
+{
+"word": "him.",
+"start": 39.565,
+"end": 39.731
+},
+{
+"word": "The",
+"start": 39.916,
+"end": 40.008
+},
+{
+"word": "adults",
+"start": 40.008,
+"end": 40.285
+},
+{
+"word": "just",
+"start": 40.497,
+"end": 40.709
+},
+{
+"word": "smiled.",
+"start": 40.709,
+"end": 41.041
+},
+{
+"word": "They",
+"start": 41.392,
+"end": 41.558
+},
+{
+"word": "grow",
+"start": 41.558,
+"end": 41.724
+},
+{
+"word": "up",
+"start": 41.724,
+"end": 41.89
+},
+{
+"word": "so",
+"start": 41.89,
+"end": 42.149
+},
+{
+"word": "fast.",
+"start": 42.176,
+"end": 42.591
+},
+{
+"word": "Day",
+"start": 42.924,
+"end": 42.979
+},
+{
+"word": "thirty,",
+"start": 43.007,
+"end": 43.311
+},
+{
+"word": "I",
+"start": 43.459,
+"end": 43.569
+},
+{
+"word": "sat",
+"start": 43.569,
+"end": 43.754
+},
+{
+"word": "alone,",
+"start": 43.754,
+"end": 44.105
+},
+{
+"word": "holding",
+"start": 44.225,
+"end": 44.474
+},
+{
+"word": "my",
+"start": 44.474,
+"end": 44.714
+},
+{
+"word": "gray",
+"start": 44.714,
+"end": 44.917
+},
+{
+"word": "egg.",
+"start": 44.917,
+"end": 45.156
+},
+{
+"word": "A",
+"start": 45.415,
+"end": 45.526
+},
+{
+"word": "tear",
+"start": 45.526,
+"end": 45.747
+},
+{
+"word": "dropped",
+"start": 45.747,
+"end": 46.005
+},
+{
+"word": "on",
+"start": 46.005,
+"end": 46.208
+},
+{
+"word": "it.",
+"start": 46.208,
+"end": 46.356
+},
+{
+"word": "Crack!",
+"start": 46.596,
+"end": 46.707
+},
+{
+"word": "A",
+"start": 47.057,
+"end": 47.205
+},
+{
+"word": "tiny",
+"start": 47.205,
+"end": 47.463
+},
+{
+"word": "hand",
+"start": 47.463,
+"end": 47.795
+},
+{
+"word": "pushed",
+"start": 47.795,
+"end": 48.017
+},
+{
+"word": "through",
+"start": 48.017,
+"end": 48.257
+},
+{
+"word": "the",
+"start": 48.257,
+"end": 48.386
+},
+{
+"word": "shell.",
+"start": 48.386,
+"end": 48.607
+},
+{
+"word": "Out",
+"start": 48.801,
+"end": 49.013
+},
+{
+"word": "stepped",
+"start": 49.013,
+"end": 49.253
+},
+{
+"word": "a",
+"start": 49.253,
+"end": 49.419
+},
+{
+"word": "boy",
+"start": 49.419,
+"end": 49.548
+},
+{
+"word": "with",
+"start": 49.548,
+"end": 49.733
+},
+{
+"word": "my",
+"start": 49.733,
+"end": 49.991
+},
+{
+"word": "freckles,",
+"start": 50.01,
+"end": 50.453
+},
+{
+"word": "my",
+"start": 50.73,
+"end": 50.803
+},
+{
+"word": "crooked",
+"start": 50.803,
+"end": 50.988
+},
+{
+"word": "tooth,",
+"start": 50.988,
+"end": 51.283
+},
+{
+"word": "and",
+"start": 51.449,
+"end": 51.578
+},
+{
+"word": "my",
+"start": 51.578,
+"end": 51.763
+},
+{
+"word": "yellow",
+"start": 51.763,
+"end": 52.021
+},
+{
+"word": "socks.",
+"start": 52.021,
+"end": 52.317
+},
+{
+"word": "He",
+"start": 52.686,
+"end": 52.778
+},
+{
+"word": "smiled",
+"start": 52.778,
+"end": 52.999
+},
+{
+"word": "at",
+"start": 52.999,
+"end": 53.221
+},
+{
+"word": "me.",
+"start": 53.221,
+"end": 53.387
+},
+{
+"word": "Thanks",
+"start": 53.59,
+"end": 53.719
+},
+{
+"word": "for",
+"start": 53.719,
+"end": 53.867
+},
+{
+"word": "keeping",
+"start": 53.867,
+"end": 54.014
+},
+{
+"word": "me",
+"start": 54.014,
+"end": 54.217
+},
+{
+"word": "warm,",
+"start": 54.217,
+"end": 54.457
+},
+{
+"word": "he",
+"start": 54.605,
+"end": 54.716
+},
+{
+"word": "said",
+"start": 54.716,
+"end": 54.863
+},
+{
+"word": "in",
+"start": 54.863,
+"end": 54.974
+},
+{
+"word": "my",
+"start": 54.974,
+"end": 55.103
+},
+{
+"word": "voice.",
+"start": 55.103,
+"end": 55.343
+},
+{
+"word": "He",
+"start": 55.675,
+"end": 55.749
+},
+{
+"word": "ran",
+"start": 55.749,
+"end": 55.934
+},
+{
+"word": "downstairs.",
+"start": 55.934,
+"end": 56.321
+},
+{
+"word": "Mom!",
+"start": 56.736,
+"end": 56.958
+},
+{
+"word": "Dad!",
+"start": 57.179,
+"end": 57.382
+},
+{
+"word": "I'm",
+"start": 57.567,
+"end": 57.751
+},
+{
+"word": "hungry!",
+"start": 57.751,
+"end": 57.991
+},
+{
+"word": "They",
+"start": 58.36,
+"end": 58.526
+},
+{
+"word": "hugged",
+"start": 58.526,
+"end": 58.748
+},
+{
+"word": "him",
+"start": 58.748,
+"end": 58.914
+},
+{
+"word": "so",
+"start": 58.914,
+"end": 59.264
+},
+{
+"word": "hard.",
+"start": 59.264,
+"end": 59.597
+},
+{
+"word": "I",
+"start": 59.855,
+"end": 59.947
+},
+{
+"word": "screamed.",
+"start": 60.095,
+"end": 60.372
+},
+{
+"word": "Nothing",
+"start": 60.787,
+"end": 60.934
+},
+{
+"word": "came",
+"start": 60.934,
+"end": 61.137
+},
+{
+"word": "out.",
+"start": 61.137,
+"end": 61.396
+},
+{
+"word": "My",
+"start": 61.617,
+"end": 61.728
+},
+{
+"word": "body",
+"start": 61.728,
+"end": 61.968
+},
+{
+"word": "felt",
+"start": 62.005,
+"end": 62.189
+},
+{
+"word": "smooth,",
+"start": 62.189,
+"end": 62.688
+},
+{
+"word": "round,",
+"start": 62.928,
+"end": 63.223
+},
+{
+"word": "cold.",
+"start": 63.463,
+"end": 63.721
+},
+{
+"word": "Mom",
+"start": 64.127,
+"end": 64.256
+},
+{
+"word": "picked",
+"start": 64.256,
+"end": 64.441
+},
+{
+"word": "me",
+"start": 64.441,
+"end": 64.607
+},
+{
+"word": "up",
+"start": 64.607,
+"end": 64.718
+},
+{
+"word": "gently",
+"start": 64.718,
+"end": 65.013
+},
+{
+"word": "and",
+"start": 65.013,
+"end": 65.271
+},
+{
+"word": "set",
+"start": 65.271,
+"end": 65.474
+},
+{
+"word": "me",
+"start": 65.474,
+"end": 65.603
+},
+{
+"word": "on",
+"start": 65.603,
+"end": 65.696
+},
+{
+"word": "the",
+"start": 65.696,
+"end": 65.806
+},
+{
+"word": "shelf.",
+"start": 65.806,
+"end": 66.009
+},
+{
+"word": "Don't",
+"start": 66.341,
+"end": 66.581
+},
+{
+"word": "touch",
+"start": 66.581,
+"end": 66.692
+},
+{
+"word": "the",
+"start": 66.692,
+"end": 66.877
+},
+{
+"word": "rock,",
+"start": 66.877,
+"end": 67.117
+},
+{
+"word": "she",
+"start": 67.301,
+"end": 67.43
+},
+{
+"word": "told",
+"start": 67.43,
+"end": 67.596
+},
+{
+"word": "him.",
+"start": 67.596,
+"end": 67.799
+},
+{
+"word": "Next",
+"start": 68.058,
+"end": 68.168
+},
+{
+"word": "spring,",
+"start": 68.168,
+"end": 68.445
+},
+{
+"word": "a",
+"start": 68.648,
+"end": 68.74
+},
+{
+"word": "new",
+"start": 68.74,
+"end": 68.907
+},
+{
+"word": "kid",
+"start": 68.907,
+"end": 69.036
+},
+{
+"word": "walked",
+"start": 69.036,
+"end": 69.257
+},
+{
+"word": "past,",
+"start": 69.257,
+"end": 69.608
+},
+{
+"word": "holding",
+"start": 69.774,
+"end": 69.922
+},
+{
+"word": "his",
+"start": 69.922,
+"end": 70.143
+},
+{
+"word": "own",
+"start": 70.143,
+"end": 70.346
+},
+{
+"word": "gray",
+"start": 70.346,
+"end": 70.586
+},
+{
+"word": "egg.",
+"start": 70.586,
+"end": 70.789
+},
+{
+"word": "He",
+"start": 71.066,
+"end": 71.158
+},
+{
+"word": "whispered",
+"start": 71.158,
+"end": 71.324
+},
+{
+"word": "to",
+"start": 71.324,
+"end": 71.582
+},
+{
+"word": "it,",
+"start": 71.582,
+"end": 71.73
+},
+{
+"word": "please",
+"start": 71.878,
+"end": 72.025
+},
+{
+"word": "be",
+"start": 72.025,
+"end": 72.228
+},
+{
+"word": "something",
+"start": 72.228,
+"end": 72.487
+},
+{
+"word": "cool.",
+"start": 72.487,
+"end": 72.837
+}
+]

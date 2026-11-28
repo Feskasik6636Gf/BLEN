@@ -13,7 +13,8 @@ permissions:
 
 env:
   BLENDER_URL: https://download.blender.org/release/Blender5.2/blender-5.2.2-linux-x64.tar.xz
-  SAMPLES: "20"
+  SAMPLES: "12"
+  STORY_NORT: "1"
 
 jobs:
   plan:
@@ -21,14 +22,17 @@ jobs:
     outputs:
       matrix: ${{ steps.p.outputs.matrix }}
       ids: ${{ steps.p.outputs.ids }}
+      slug: ${{ steps.p.outputs.slug }}
     steps:
       - uses: actions/checkout@v4
       - id: p
         run: |
+          SLUG=$(tr -d ' \n' < studio/ci_slug.txt 2>/dev/null || echo story)
+          echo "slug=$SLUG" >> "$GITHUB_OUTPUT"
           IDS=$(tr -d ' \n' < studio/ci_ids.txt 2>/dev/null || echo all)
           [ -z "$IDS" ] && IDS=all
           echo "ids=$IDS" >> "$GITHUB_OUTPUT"
-          echo "matrix=$(python3 studio/tools/plan_chunks.py story 95 "$IDS")" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 studio/tools/plan_chunks.py "$SLUG" 60 "$IDS")" >> "$GITHUB_OUTPUT"
 
   render:
     needs: plan
@@ -63,10 +67,10 @@ jobs:
         env:
           BLENDER: /home/runner/blender/blender
         run: |
-          xvfb-run -a python3 tools/blend.py story final "${{ matrix.ids }}" "$SAMPLES"
-          grep -c FAILED videos/story/render_log_final.txt && { echo "a shot failed"; cat videos/story/render_log_final.txt; exit 1; } || true
+          xvfb-run -a python3 tools/blend.py ${{ needs.plan.outputs.slug }} final "${{ matrix.ids }}" "$SAMPLES"
+          grep -c FAILED videos/${{ needs.plan.outputs.slug }}/render_log_final.txt && { echo "a shot failed"; cat videos/${{ needs.plan.outputs.slug }}/render_log_final.txt; exit 1; } || true
       - name: Encode chunk
-        working-directory: studio/videos/story
+        working-directory: studio/videos/${{ needs.plan.outputs.slug }}
         run: |
           cd frames
           FIRST=$(ls *.png | sort | head -1 | sed 's/\.png//')
@@ -77,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ strategy.job-index }}
-          path: studio/videos/story/chunk.mp4
+          path: studio/videos/${{ needs.plan.outputs.slug }}/chunk.mp4
           retention-days: 3
 
   finish:
@@ -104,17 +108,17 @@ jobs:
       - name: Mix sound, burn captions, mux
         working-directory: studio
         run: |
-          python3 tools/finish.py story --silent "$GITHUB_WORKSPACE/silent.mp4" --no-music
-          ls -la videos/story/out
+          python3 tools/finish.py ${{ needs.plan.outputs.slug }} --silent "$GITHUB_WORKSPACE/silent.mp4" --no-music
+          ls -la videos/${{ needs.plan.outputs.slug }}/out
       - uses: actions/upload-artifact@v4
         with:
-          name: story-final
-          path: studio/videos/story/out/*.mp4
+          name: ${{ needs.plan.outputs.slug }}-final
+          path: studio/videos/${{ needs.plan.outputs.slug }}/out/*.mp4
           retention-days: 30
       - name: Publish release
         if: needs.plan.outputs.ids == 'all'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "story-run-${{ github.run_number }}" studio/videos/story/out/final.mp4 studio/videos/story/out/final_phone.mp4 \
-            --title "story (run ${{ github.run_number }})" --notes "Rendered by GitHub Actions" --target "${{ github.sha }}"
+          gh release create "${{ needs.plan.outputs.slug }}-run-${{ github.run_number }}" studio/videos/${{ needs.plan.outputs.slug }}/out/final.mp4 studio/videos/${{ needs.plan.outputs.slug }}/out/final_phone.mp4 \
+            --title "${{ needs.plan.outputs.slug }} (run ${{ github.run_number }})" --notes "Rendered by GitHub Actions" --target "${{ github.sha }}"
