@@ -1,0 +1,6 @@
+videos/*/frames/
+videos/*/preview/
+videos/*/blend/
+videos/*/out/
+__pycache__/
+.venv/

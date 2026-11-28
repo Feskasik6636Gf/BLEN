@@ -1,0 +1,120 @@
+name: render-story
+
+# Renders videos/story shot-by-shot in parallel Blender jobs, then mixes sound, burns
+# Titan One captions and publishes final.mp4 as an artifact and a GitHub release.
+on:
+  push:
+    branches: [claude/ku-dmvebd]
+    paths: ['studio/**', '.github/workflows/render-story.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  BLENDER_URL: https://download.blender.org/release/Blender5.2/blender-5.2.2-linux-x64.tar.xz
+  SAMPLES: "20"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          IDS=$(tr -d ' \n' < studio/ci_ids.txt 2>/dev/null || echo all)
+          [ -z "$IDS" ] && IDS=all
+          echo "ids=$IDS" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 studio/tools/plan_chunks.py story 95 "$IDS")" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ids: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libgl1 libgl1-mesa-dri libxkbcommon0 libxi6 libxxf86vm1 libxfixes3 \
+            libxrender1 libsm6 libxext6 libx11-6 libwayland-client0 libwayland-egl1 libdecor-0-0 xvfb libgomp1 ffmpeg
+          python3 -m pip install --quiet pillow
+      - name: Blender (cached)
+        id: bl
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-5.2.2-linux
+      - name: Download Blender
+        if: steps.bl.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/blender
+          curl -sL "$BLENDER_URL" | tar -xJ -C ~/blender --strip-components=1
+      - name: Render shots ${{ matrix.ids }}
+        working-directory: studio
+        env:
+          BLENDER: /home/runner/blender/blender
+        run: |
+          xvfb-run -a python3 tools/blend.py story final "${{ matrix.ids }}" "$SAMPLES"
+          grep -c FAILED videos/story/render_log_final.txt && { echo "a shot failed"; cat videos/story/render_log_final.txt; exit 1; } || true
+      - name: Encode chunk
+        working-directory: studio/videos/story
+        run: |
+          cd frames
+          FIRST=$(ls *.png | sort | head -1 | sed 's/\.png//')
+          N=$(ls *.png | wc -l)
+          echo "frames: $N starting at $FIRST"
+          ffmpeg -v error -framerate 30 -start_number $((10#$FIRST)) -i %04d.png -frames:v "$N" \
+            -c:v libx264 -crf 9 -preset veryfast -pix_fmt yuv420p -r 30 ../chunk.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ strategy.job-index }}
+          path: studio/videos/story/chunk.mp4
+          retention-days: 3
+
+  finish:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet numpy
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+      - name: Join chunks
+        run: |
+          ls chunks
+          for d in $(ls chunks | sort -t- -k2 -n); do echo "file '$PWD/chunks/$d/chunk.mp4'"; done > list.txt
+          cat list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy silent.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 silent.mp4
+      - name: Mix sound, burn captions, mux
+        working-directory: studio
+        run: |
+          python3 tools/finish.py story --silent "$GITHUB_WORKSPACE/silent.mp4" --no-music
+          ls -la videos/story/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-final
+          path: studio/videos/story/out/*.mp4
+          retention-days: 30
+      - name: Publish release
+        if: needs.plan.outputs.ids == 'all'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "story-run-${{ github.run_number }}" studio/videos/story/out/final.mp4 studio/videos/story/out/final_phone.mp4 \
+            --title "story (run ${{ github.run_number }})" --notes "Rendered by GitHub Actions" --target "${{ github.sha }}"
