@@ -1057,7 +1057,7 @@ def s43(t0, t1):
 @S(44, 186, 187, "Surprise!")
 def s44(t0, t1):
     town_scene()
-    banner_text("SURPRISE!", (0, -16, 9), 16, 4.5, bg="#e8574a")
+    banner_text("SURPRISE!", (0, -16, 9), 9.5, 3.0, bg="#e8574a")
     crowd_ring("sp", t0, t1, 12, (0, -26), 6, 11, mode="cheer", seed=9, kid0=320)
     for i in range(10):
         pass
