@@ -1,0 +1,398 @@
+[
+ {
+  "text": "In this world, everyone has a health bar floating above their head.",
+  "start": 0.0,
+  "end": 2.849,
+  "startFrame": 0,
+  "endFrame": 85,
+  "words": [
+   0,
+   11
+  ]
+ },
+ {
+  "text": "Fall off your bike?",
+  "start": 3.182,
+  "end": 3.719,
+  "startFrame": 95,
+  "endFrame": 112,
+  "words": [
+   12,
+   15
+  ]
+ },
+ {
+  "text": "It drops.",
+  "start": 3.923,
+  "end": 4.311,
+  "startFrame": 118,
+  "endFrame": 129,
+  "words": [
+   16,
+   17
+  ]
+ },
+ {
+  "text": "Eat pizza?",
+  "start": 4.7,
+  "end": 5.144,
+  "startFrame": 141,
+  "endFrame": 154,
+  "words": [
+   18,
+   19
+  ]
+ },
+ {
+  "text": "It fills.",
+  "start": 5.31,
+  "end": 5.68,
+  "startFrame": 159,
+  "endFrame": 170,
+  "words": [
+   20,
+   21
+  ]
+ },
+ {
+  "text": "Nobody can see their own bar.",
+  "start": 6.097,
+  "end": 7.429,
+  "startFrame": 183,
+  "endFrame": 223,
+  "words": [
+   22,
+   27
+  ]
+ },
+ {
+  "text": "My bar has never moved.",
+  "start": 7.743,
+  "end": 9.094,
+  "startFrame": 232,
+  "endFrame": 273,
+  "words": [
+   28,
+   32
+  ]
+ },
+ {
+  "text": "But my mom's bar is at 4%.",
+  "start": 9.334,
+  "end": 11.074,
+  "startFrame": 280,
+  "endFrame": 332,
+  "words": [
+   33,
+   39
+  ]
+ },
+ {
+  "text": "I'm just tired, she says.",
+  "start": 11.185,
+  "end": 12.72,
+  "startFrame": 336,
+  "endFrame": 382,
+  "words": [
+   40,
+   44
+  ]
+ },
+ {
+  "text": "Tarasik's is at 20.",
+  "start": 13.137,
+  "end": 14.154,
+  "startFrame": 394,
+  "endFrame": 425,
+  "words": [
+   45,
+   48
+  ]
+ },
+ {
+  "text": "Grandma's was full last summer.",
+  "start": 14.376,
+  "end": 15.672,
+  "startFrame": 431,
+  "endFrame": 470,
+  "words": [
+   49,
+   53
+  ]
+ },
+ {
+  "text": "Now she's at 15.",
+  "start": 15.949,
+  "end": 16.763,
+  "startFrame": 478,
+  "endFrame": 503,
+  "words": [
+   54,
+   57
+  ]
+ },
+ {
+  "text": "Our whole street looks sleepy.",
+  "start": 17.115,
+  "end": 18.391,
+  "startFrame": 513,
+  "endFrame": 552,
+  "words": [
+   58,
+   62
+  ]
+ },
+ {
+  "text": "Then I locked myself in my room for three days.",
+  "start": 18.724,
+  "end": 20.871,
+  "startFrame": 562,
+  "endFrame": 626,
+  "words": [
+   63,
+   72
+  ]
+ },
+ {
+  "text": "Mom's bar climbed to 30.",
+  "start": 21.287,
+  "end": 22.36,
+  "startFrame": 639,
+  "endFrame": 671,
+  "words": [
+   73,
+   77
+  ]
+ },
+ {
+  "text": "I opened the door.",
+  "start": 22.638,
+  "end": 23.248,
+  "startFrame": 679,
+  "endFrame": 697,
+  "words": [
+   78,
+   81
+  ]
+ },
+ {
+  "text": "It started falling again.",
+  "start": 23.526,
+  "end": 24.451,
+  "startFrame": 706,
+  "endFrame": 734,
+  "words": [
+   82,
+   85
+  ]
+ },
+ {
+  "text": "I told Tarasik and he held a stopwatch beside me.",
+  "start": 24.71,
+  "end": 27.06,
+  "startFrame": 741,
+  "endFrame": 812,
+  "words": [
+   86,
+   95
+  ]
+ },
+ {
+  "text": "His bar dropped 5 every minute.",
+  "start": 27.208,
+  "end": 29.262,
+  "startFrame": 816,
+  "endFrame": 878,
+  "words": [
+   96,
+   101
+  ]
+ },
+ {
+  "text": "Dude, he whispered.",
+  "start": 29.632,
+  "end": 30.298,
+  "startFrame": 889,
+  "endFrame": 909,
+  "words": [
+   102,
+   104
+  ]
+ },
+ {
+  "text": "It's you.",
+  "start": 30.538,
+  "end": 30.964,
+  "startFrame": 916,
+  "endFrame": 929,
+  "words": [
+   105,
+   106
+  ]
+ },
+ {
+  "text": "That night, I packed a bag.",
+  "start": 31.315,
+  "end": 32.499,
+  "startFrame": 939,
+  "endFrame": 975,
+  "words": [
+   107,
+   112
+  ]
+ },
+ {
+  "text": "Mom was asleep.",
+  "start": 32.888,
+  "end": 33.388,
+  "startFrame": 987,
+  "endFrame": 1002,
+  "words": [
+   113,
+   115
+  ]
+ },
+ {
+  "text": "Her bar glowing at 10%.",
+  "start": 33.665,
+  "end": 35.108,
+  "startFrame": 1010,
+  "endFrame": 1053,
+  "words": [
+   116,
+   120
+  ]
+ },
+ {
+  "text": "I left a note.",
+  "start": 35.219,
+  "end": 35.811,
+  "startFrame": 1057,
+  "endFrame": 1074,
+  "words": [
+   121,
+   124
+  ]
+ },
+ {
+  "text": "I'm going to a place with no one.",
+  "start": 36.107,
+  "end": 37.477,
+  "startFrame": 1083,
+  "endFrame": 1124,
+  "words": [
+   125,
+   132
+  ]
+ },
+ {
+  "text": "I walked until the houses disappeared.",
+  "start": 37.736,
+  "end": 39.234,
+  "startFrame": 1132,
+  "endFrame": 1177,
+  "words": [
+   133,
+   138
+  ]
+ },
+ {
+  "text": "Now I live in a cabin in the woods.",
+  "start": 39.586,
+  "end": 41.048,
+  "startFrame": 1188,
+  "endFrame": 1231,
+  "words": [
+   139,
+   147
+  ]
+ },
+ {
+  "text": "Last week, Grandma's bar was 90.",
+  "start": 41.464,
+  "end": 43.018,
+  "startFrame": 1244,
+  "endFrame": 1291,
+  "words": [
+   148,
+   153
+  ]
+ },
+ {
+  "text": "Mom's was full.",
+  "start": 43.434,
+  "end": 44.137,
+  "startFrame": 1303,
+  "endFrame": 1324,
+  "words": [
+   154,
+   156
+  ]
+ },
+ {
+  "text": "Everyone is fine without me.",
+  "start": 44.415,
+  "end": 45.507,
+  "startFrame": 1332,
+  "endFrame": 1365,
+  "words": [
+   157,
+   161
+  ]
+ },
+ {
+  "text": "Yesterday, I found a lost puppy.",
+  "start": 45.784,
+  "end": 47.135,
+  "startFrame": 1374,
+  "endFrame": 1414,
+  "words": [
+   162,
+   167
+  ]
+ },
+ {
+  "text": "It curled up in my arms.",
+  "start": 47.412,
+  "end": 48.43,
+  "startFrame": 1422,
+  "endFrame": 1453,
+  "words": [
+   168,
+   173
+  ]
+ },
+ {
+  "text": "I felt its heartbeat.",
+  "start": 48.708,
+  "end": 49.522,
+  "startFrame": 1461,
+  "endFrame": 1486,
+  "words": [
+   174,
+   177
+  ]
+ },
+ {
+  "text": "Its bar dropped 1%.",
+  "start": 49.799,
+  "end": 51.15,
+  "startFrame": 1494,
+  "endFrame": 1534,
+  "words": [
+   178,
+   181
+  ]
+ },
+ {
+  "text": "I didn't put it down.",
+  "start": 51.353,
+  "end": 52.186,
+  "startFrame": 1541,
+  "endFrame": 1566,
+  "words": [
+   182,
+   186
+  ]
+ }
+]
