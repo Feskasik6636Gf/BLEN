@@ -1,0 +1,453 @@
+[
+ {
+  "text": "In this world, everyone lives on a gigantic escalator that never stops.",
+  "start": 0.0,
+  "end": 3.685,
+  "startFrame": 0,
+  "endFrame": 111,
+  "words": [
+   0,
+   11
+  ]
+ },
+ {
+  "text": "Houses sit on the steps, schools every hundred steps.",
+  "start": 4.098,
+  "end": 6.591,
+  "startFrame": 123,
+  "endFrame": 198,
+  "words": [
+   12,
+   20
+  ]
+ },
+ {
+  "text": "I was born on step 4112.",
+  "start": 7.004,
+  "end": 8.764,
+  "startFrame": 210,
+  "endFrame": 263,
+  "words": [
+   21,
+   26
+  ]
+ },
+ {
+  "text": "Nobody knows where it starts.",
+  "start": 9.176,
+  "end": 10.258,
+  "startFrame": 275,
+  "endFrame": 308,
+  "words": [
+   27,
+   31
+  ]
+ },
+ {
+  "text": "Everyone knows where it ends.",
+  "start": 10.671,
+  "end": 11.771,
+  "startFrame": 320,
+  "endFrame": 353,
+  "words": [
+   32,
+   36
+  ]
+ },
+ {
+  "text": "At the top, in the fog.",
+  "start": 12.027,
+  "end": 13.127,
+  "startFrame": 361,
+  "endFrame": 394,
+  "words": [
+   37,
+   42
+  ]
+ },
+ {
+  "text": "When people get old, they get a party called Going Up Day.",
+  "start": 13.439,
+  "end": 15.859,
+  "startFrame": 403,
+  "endFrame": 476,
+  "words": [
+   43,
+   54
+  ]
+ },
+ {
+  "text": "Everybody cheers, throws confetti, and waves goodbye.",
+  "start": 16.208,
+  "end": 18.499,
+  "startFrame": 486,
+  "endFrame": 555,
+  "words": [
+   55,
+   61
+  ]
+ },
+ {
+  "text": "Nobody comes back down.",
+  "start": 18.884,
+  "end": 19.856,
+  "startFrame": 567,
+  "endFrame": 596,
+  "words": [
+   62,
+   65
+  ]
+ },
+ {
+  "text": "I always wondered where they went.",
+  "start": 20.168,
+  "end": 21.249,
+  "startFrame": 605,
+  "endFrame": 637,
+  "words": [
+   66,
+   71
+  ]
+ },
+ {
+  "text": "Tarasik says the top has free pizza.",
+  "start": 21.616,
+  "end": 23.193,
+  "startFrame": 648,
+  "endFrame": 696,
+  "words": [
+   72,
+   78
+  ]
+ },
+ {
+  "text": "My grandpa went up when I was six.",
+  "start": 23.541,
+  "end": 24.788,
+  "startFrame": 706,
+  "endFrame": 744,
+  "words": [
+   79,
+   86
+  ]
+ },
+ {
+  "text": "He winked at me and said, don't drop your toy.",
+  "start": 24.788,
+  "end": 26.933,
+  "startFrame": 744,
+  "endFrame": 808,
+  "words": [
+   87,
+   96
+  ]
+ },
+ {
+  "text": "I never understood that.",
+  "start": 27.19,
+  "end": 28.198,
+  "startFrame": 816,
+  "endFrame": 846,
+  "words": [
+   97,
+   100
+  ]
+ },
+ {
+  "text": "Nobody can walk down.",
+  "start": 28.51,
+  "end": 29.5,
+  "startFrame": 855,
+  "endFrame": 885,
+  "words": [
+   101,
+   104
+  ]
+ },
+ {
+  "text": "It's rude, and the mailman does it anyway.",
+  "start": 29.72,
+  "end": 31.297,
+  "startFrame": 892,
+  "endFrame": 939,
+  "words": [
+   105,
+   112
+  ]
+ },
+ {
+  "text": "Last week, it was Tarasik's grandma's turn.",
+  "start": 31.7,
+  "end": 33.442,
+  "startFrame": 951,
+  "endFrame": 1003,
+  "words": [
+   113,
+   119
+  ]
+ },
+ {
+  "text": "I snuck up behind the parade.",
+  "start": 33.772,
+  "end": 34.817,
+  "startFrame": 1013,
+  "endFrame": 1045,
+  "words": [
+   120,
+   125
+  ]
+ },
+ {
+  "text": "The steps got faster.",
+  "start": 35.11,
+  "end": 36.064,
+  "startFrame": 1053,
+  "endFrame": 1082,
+  "words": [
+   126,
+   129
+  ]
+ },
+ {
+  "text": "Fog swallowed the whole crowd.",
+  "start": 36.476,
+  "end": 37.65,
+  "startFrame": 1094,
+  "endFrame": 1130,
+  "words": [
+   130,
+   134
+  ]
+ },
+ {
+  "text": "Then, the steps flattened and slipped underneath the floor.",
+  "start": 38.016,
+  "end": 40.271,
+  "startFrame": 1140,
+  "endFrame": 1208,
+  "words": [
+   135,
+   143
+  ]
+ },
+ {
+  "text": "Grandma disappeared.",
+  "start": 40.656,
+  "end": 41.316,
+  "startFrame": 1220,
+  "endFrame": 1239,
+  "words": [
+   144,
+   145
+  ]
+ },
+ {
+  "text": "So I jumped after her.",
+  "start": 41.683,
+  "end": 42.6,
+  "startFrame": 1250,
+  "endFrame": 1278,
+  "words": [
+   146,
+   150
+  ]
+ },
+ {
+  "text": "Darkness, cold wind.",
+  "start": 42.857,
+  "end": 43.782,
+  "startFrame": 1286,
+  "endFrame": 1313,
+  "words": [
+   151,
+   153
+  ]
+ },
+ {
+  "text": "We were riding down.",
+  "start": 44.057,
+  "end": 44.827,
+  "startFrame": 1322,
+  "endFrame": 1345,
+  "words": [
+   154,
+   157
+  ]
+ },
+ {
+  "text": "Thousands of old people sat quietly on the steps, going back toward the bottom.",
+  "start": 45.24,
+  "end": 48.357,
+  "startFrame": 1357,
+  "endFrame": 1451,
+  "words": [
+   158,
+   171
+  ]
+ },
+ {
+  "text": "They were laughing, talking, holding hands.",
+  "start": 48.632,
+  "end": 50.667,
+  "startFrame": 1459,
+  "endFrame": 1520,
+  "words": [
+   172,
+   177
+  ]
+ },
+ {
+  "text": "Grandpa spotted me and smiled.",
+  "start": 50.887,
+  "end": 52.152,
+  "startFrame": 1527,
+  "endFrame": 1565,
+  "words": [
+   178,
+   182
+  ]
+ },
+ {
+  "text": "You dropped your toy, buddy, he said.",
+  "start": 52.555,
+  "end": 53.967,
+  "startFrame": 1577,
+  "endFrame": 1619,
+  "words": [
+   183,
+   189
+  ]
+ },
+ {
+  "text": "Not yet, I answered.",
+  "start": 54.279,
+  "end": 55.159,
+  "startFrame": 1628,
+  "endFrame": 1655,
+  "words": [
+   190,
+   193
+  ]
+ },
+ {
+  "text": "You will.",
+  "start": 55.544,
+  "end": 55.947,
+  "startFrame": 1666,
+  "endFrame": 1678,
+  "words": [
+   194,
+   195
+  ]
+ },
+ {
+  "text": "My toy truck slipped from my pocket and tumbled into the dark.",
+  "start": 56.277,
+  "end": 58.807,
+  "startFrame": 1688,
+  "endFrame": 1764,
+  "words": [
+   196,
+   207
+  ]
+ },
+ {
+  "text": "Then, he pointed far below.",
+  "start": 59.192,
+  "end": 60.366,
+  "startFrame": 1776,
+  "endFrame": 1811,
+  "words": [
+   208,
+   212
+  ]
+ },
+ {
+  "text": "At the bottom, a baby cried on step one.",
+  "start": 60.696,
+  "end": 62.584,
+  "startFrame": 1821,
+  "endFrame": 1878,
+  "words": [
+   213,
+   221
+  ]
+ },
+ {
+  "text": "Everyone down here sighed.",
+  "start": 62.859,
+  "end": 63.923,
+  "startFrame": 1886,
+  "endFrame": 1918,
+  "words": [
+   222,
+   225
+  ]
+ },
+ {
+  "text": "We're nearly home.",
+  "start": 64.326,
+  "end": 65.059,
+  "startFrame": 1930,
+  "endFrame": 1952,
+  "words": [
+   226,
+   228
+  ]
+ },
+ {
+  "text": "I woke up on my own step.",
+  "start": 65.408,
+  "end": 66.508,
+  "startFrame": 1962,
+  "endFrame": 1995,
+  "words": [
+   229,
+   235
+  ]
+ },
+ {
+  "text": "That morning, my baby sister was born.",
+  "start": 66.838,
+  "end": 68.378,
+  "startFrame": 2005,
+  "endFrame": 2051,
+  "words": [
+   236,
+   242
+  ]
+ },
+ {
+  "text": "She stared at me.",
+  "start": 68.69,
+  "end": 69.368,
+  "startFrame": 2061,
+  "endFrame": 2081,
+  "words": [
+   243,
+   246
+  ]
+ },
+ {
+  "text": "Then she giggled and opened her tiny hand.",
+  "start": 69.588,
+  "end": 71.33,
+  "startFrame": 2088,
+  "endFrame": 2140,
+  "words": [
+   247,
+   254
+  ]
+ },
+ {
+  "text": "She was holding my toy.",
+  "start": 71.623,
+  "end": 72.558,
+  "startFrame": 2149,
+  "endFrame": 2177,
+  "words": [
+   255,
+   259
+  ]
+ }
+]

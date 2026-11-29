@@ -1,0 +1,1302 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.147
+},
+{
+"word": "this",
+"start": 0.147,
+"end": 0.293
+},
+{
+"word": "world,",
+"start": 0.293,
+"end": 0.623
+},
+{
+"word": "everyone",
+"start": 0.843,
+"end": 1.045
+},
+{
+"word": "lives",
+"start": 1.045,
+"end": 1.357
+},
+{
+"word": "on",
+"start": 1.357,
+"end": 1.577
+},
+{
+"word": "a",
+"start": 1.577,
+"end": 1.705
+},
+{
+"word": "gigantic",
+"start": 1.806,
+"end": 2.072
+},
+{
+"word": "escalator",
+"start": 2.163,
+"end": 2.732
+},
+{
+"word": "that",
+"start": 2.732,
+"end": 2.897
+},
+{
+"word": "never",
+"start": 2.897,
+"end": 3.227
+},
+{
+"word": "stops.",
+"start": 3.227,
+"end": 3.685
+},
+{
+"word": "Houses",
+"start": 4.098,
+"end": 4.098
+},
+{
+"word": "sit",
+"start": 4.098,
+"end": 4.354
+},
+{
+"word": "on",
+"start": 4.354,
+"end": 4.464
+},
+{
+"word": "the",
+"start": 4.464,
+"end": 4.593
+},
+{
+"word": "steps,",
+"start": 4.593,
+"end": 4.813
+},
+{
+"word": "schools",
+"start": 5.216,
+"end": 5.381
+},
+{
+"word": "every",
+"start": 5.381,
+"end": 5.894
+},
+{
+"word": "hundred",
+"start": 5.894,
+"end": 6.188
+},
+{
+"word": "steps.",
+"start": 6.188,
+"end": 6.591
+},
+{
+"word": "I",
+"start": 7.004,
+"end": 7.022
+},
+{
+"word": "was",
+"start": 7.022,
+"end": 7.169
+},
+{
+"word": "born",
+"start": 7.169,
+"end": 7.37
+},
+{
+"word": "on",
+"start": 7.37,
+"end": 7.627
+},
+{
+"word": "step",
+"start": 7.627,
+"end": 7.755
+},
+{
+"word": "4112.",
+"start": 7.82,
+"end": 8.764
+},
+{
+"word": "Nobody",
+"start": 9.176,
+"end": 9.433
+},
+{
+"word": "knows",
+"start": 9.433,
+"end": 9.671
+},
+{
+"word": "where",
+"start": 9.671,
+"end": 9.873
+},
+{
+"word": "it",
+"start": 9.873,
+"end": 9.983
+},
+{
+"word": "starts.",
+"start": 9.983,
+"end": 10.258
+},
+{
+"word": "Everyone",
+"start": 10.671,
+"end": 10.909
+},
+{
+"word": "knows",
+"start": 10.909,
+"end": 11.184
+},
+{
+"word": "where",
+"start": 11.184,
+"end": 11.386
+},
+{
+"word": "it",
+"start": 11.386,
+"end": 11.477
+},
+{
+"word": "ends.",
+"start": 11.624,
+"end": 11.771
+},
+{
+"word": "At",
+"start": 12.027,
+"end": 12.137
+},
+{
+"word": "the",
+"start": 12.137,
+"end": 12.266
+},
+{
+"word": "top,",
+"start": 12.266,
+"end": 12.486
+},
+{
+"word": "in",
+"start": 12.651,
+"end": 12.779
+},
+{
+"word": "the",
+"start": 12.779,
+"end": 12.907
+},
+{
+"word": "fog.",
+"start": 12.907,
+"end": 13.127
+},
+{
+"word": "When",
+"start": 13.439,
+"end": 13.512
+},
+{
+"word": "people",
+"start": 13.512,
+"end": 13.714
+},
+{
+"word": "get",
+"start": 13.714,
+"end": 13.897
+},
+{
+"word": "old,",
+"start": 13.897,
+"end": 14.191
+},
+{
+"word": "they",
+"start": 14.301,
+"end": 14.429
+},
+{
+"word": "get",
+"start": 14.429,
+"end": 14.521
+},
+{
+"word": "a",
+"start": 14.521,
+"end": 14.631
+},
+{
+"word": "party",
+"start": 14.631,
+"end": 14.851
+},
+{
+"word": "called",
+"start": 14.851,
+"end": 15.162
+},
+{
+"word": "Going",
+"start": 15.199,
+"end": 15.493
+},
+{
+"word": "Up",
+"start": 15.493,
+"end": 15.676
+},
+{
+"word": "Day.",
+"start": 15.676,
+"end": 15.859
+},
+{
+"word": "Everybody",
+"start": 16.208,
+"end": 16.464
+},
+{
+"word": "cheers,",
+"start": 16.464,
+"end": 16.813
+},
+{
+"word": "throws",
+"start": 17.106,
+"end": 17.289
+},
+{
+"word": "confetti,",
+"start": 17.463,
+"end": 17.693
+},
+{
+"word": "and",
+"start": 17.894,
+"end": 17.968
+},
+{
+"word": "waves",
+"start": 17.968,
+"end": 18.206
+},
+{
+"word": "goodbye.",
+"start": 18.206,
+"end": 18.499
+},
+{
+"word": "Nobody",
+"start": 18.884,
+"end": 19.123
+},
+{
+"word": "comes",
+"start": 19.123,
+"end": 19.379
+},
+{
+"word": "back",
+"start": 19.379,
+"end": 19.618
+},
+{
+"word": "down.",
+"start": 19.618,
+"end": 19.856
+},
+{
+"word": "I",
+"start": 20.168,
+"end": 20.278
+},
+{
+"word": "always",
+"start": 20.278,
+"end": 20.443
+},
+{
+"word": "wondered",
+"start": 20.443,
+"end": 20.681
+},
+{
+"word": "where",
+"start": 20.681,
+"end": 20.883
+},
+{
+"word": "they",
+"start": 20.883,
+"end": 21.011
+},
+{
+"word": "went.",
+"start": 21.011,
+"end": 21.249
+},
+{
+"word": "Tarasik",
+"start": 21.616,
+"end": 21.965
+},
+{
+"word": "says",
+"start": 21.965,
+"end": 22.13
+},
+{
+"word": "the",
+"start": 22.13,
+"end": 22.313
+},
+{
+"word": "top",
+"start": 22.313,
+"end": 22.46
+},
+{
+"word": "has",
+"start": 22.46,
+"end": 22.643
+},
+{
+"word": "free",
+"start": 22.67,
+"end": 22.863
+},
+{
+"word": "pizza.",
+"start": 22.863,
+"end": 23.193
+},
+{
+"word": "My",
+"start": 23.541,
+"end": 23.633
+},
+{
+"word": "grandpa",
+"start": 23.633,
+"end": 23.963
+},
+{
+"word": "went",
+"start": 23.963,
+"end": 24.11
+},
+{
+"word": "up",
+"start": 24.11,
+"end": 24.238
+},
+{
+"word": "when",
+"start": 24.238,
+"end": 24.348
+},
+{
+"word": "I",
+"start": 24.348,
+"end": 24.44
+},
+{
+"word": "was",
+"start": 24.44,
+"end": 24.568
+},
+{
+"word": "six.",
+"start": 24.568,
+"end": 24.788
+},
+{
+"word": "He",
+"start": 24.788,
+"end": 25.265
+},
+{
+"word": "winked",
+"start": 25.265,
+"end": 25.576
+},
+{
+"word": "at",
+"start": 25.576,
+"end": 25.613
+},
+{
+"word": "me",
+"start": 25.613,
+"end": 25.723
+},
+{
+"word": "and",
+"start": 25.723,
+"end": 25.851
+},
+{
+"word": "said,",
+"start": 25.851,
+"end": 26.035
+},
+{
+"word": "don't",
+"start": 26.328,
+"end": 26.401
+},
+{
+"word": "drop",
+"start": 26.401,
+"end": 26.548
+},
+{
+"word": "your",
+"start": 26.548,
+"end": 26.695
+},
+{
+"word": "toy.",
+"start": 26.695,
+"end": 26.933
+},
+{
+"word": "I",
+"start": 27.19,
+"end": 27.3
+},
+{
+"word": "never",
+"start": 27.3,
+"end": 27.483
+},
+{
+"word": "understood",
+"start": 27.483,
+"end": 27.868
+},
+{
+"word": "that.",
+"start": 27.868,
+"end": 28.198
+},
+{
+"word": "Nobody",
+"start": 28.51,
+"end": 28.675
+},
+{
+"word": "can",
+"start": 28.675,
+"end": 28.95
+},
+{
+"word": "walk",
+"start": 28.95,
+"end": 29.152
+},
+{
+"word": "down.",
+"start": 29.152,
+"end": 29.5
+},
+{
+"word": "It's",
+"start": 29.72,
+"end": 29.885
+},
+{
+"word": "rude,",
+"start": 29.885,
+"end": 30.142
+},
+{
+"word": "and",
+"start": 30.38,
+"end": 30.435
+},
+{
+"word": "the",
+"start": 30.435,
+"end": 30.527
+},
+{
+"word": "mailman",
+"start": 30.527,
+"end": 30.802
+},
+{
+"word": "does",
+"start": 30.802,
+"end": 30.948
+},
+{
+"word": "it",
+"start": 30.948,
+"end": 31.077
+},
+{
+"word": "anyway.",
+"start": 31.077,
+"end": 31.297
+},
+{
+"word": "Last",
+"start": 31.7,
+"end": 31.81
+},
+{
+"word": "week,",
+"start": 31.81,
+"end": 32.048
+},
+{
+"word": "it",
+"start": 32.14,
+"end": 32.287
+},
+{
+"word": "was",
+"start": 32.287,
+"end": 32.397
+},
+{
+"word": "Tarasik's",
+"start": 32.397,
+"end": 32.947
+},
+{
+"word": "grandma's",
+"start": 32.947,
+"end": 33.24
+},
+{
+"word": "turn.",
+"start": 33.24,
+"end": 33.442
+},
+{
+"word": "I",
+"start": 33.772,
+"end": 33.79
+},
+{
+"word": "snuck",
+"start": 33.79,
+"end": 34.029
+},
+{
+"word": "up",
+"start": 34.029,
+"end": 34.175
+},
+{
+"word": "behind",
+"start": 34.175,
+"end": 34.414
+},
+{
+"word": "the",
+"start": 34.414,
+"end": 34.542
+},
+{
+"word": "parade.",
+"start": 34.542,
+"end": 34.817
+},
+{
+"word": "The",
+"start": 35.11,
+"end": 35.202
+},
+{
+"word": "steps",
+"start": 35.202,
+"end": 35.404
+},
+{
+"word": "got",
+"start": 35.404,
+"end": 35.587
+},
+{
+"word": "faster.",
+"start": 35.633,
+"end": 36.064
+},
+{
+"word": "Fog",
+"start": 36.476,
+"end": 36.476
+},
+{
+"word": "swallowed",
+"start": 36.476,
+"end": 36.898
+},
+{
+"word": "the",
+"start": 36.898,
+"end": 37.1
+},
+{
+"word": "whole",
+"start": 37.127,
+"end": 37.356
+},
+{
+"word": "crowd.",
+"start": 37.356,
+"end": 37.65
+},
+{
+"word": "Then,",
+"start": 38.016,
+"end": 38.163
+},
+{
+"word": "the",
+"start": 38.291,
+"end": 38.401
+},
+{
+"word": "steps",
+"start": 38.401,
+"end": 38.603
+},
+{
+"word": "flattened",
+"start": 38.667,
+"end": 38.988
+},
+{
+"word": "and",
+"start": 38.988,
+"end": 39.263
+},
+{
+"word": "slipped",
+"start": 39.263,
+"end": 39.538
+},
+{
+"word": "underneath",
+"start": 39.538,
+"end": 39.85
+},
+{
+"word": "the",
+"start": 39.85,
+"end": 40.051
+},
+{
+"word": "floor.",
+"start": 40.051,
+"end": 40.271
+},
+{
+"word": "Grandma",
+"start": 40.656,
+"end": 40.84
+},
+{
+"word": "disappeared.",
+"start": 40.84,
+"end": 41.316
+},
+{
+"word": "So",
+"start": 41.683,
+"end": 41.866
+},
+{
+"word": "I",
+"start": 41.866,
+"end": 41.958
+},
+{
+"word": "jumped",
+"start": 41.958,
+"end": 42.086
+},
+{
+"word": "after",
+"start": 42.086,
+"end": 42.398
+},
+{
+"word": "her.",
+"start": 42.398,
+"end": 42.6
+},
+{
+"word": "Darkness,",
+"start": 42.857,
+"end": 43.058
+},
+{
+"word": "cold",
+"start": 43.471,
+"end": 43.489
+},
+{
+"word": "wind.",
+"start": 43.489,
+"end": 43.782
+},
+{
+"word": "We",
+"start": 44.057,
+"end": 44.149
+},
+{
+"word": "were",
+"start": 44.149,
+"end": 44.277
+},
+{
+"word": "riding",
+"start": 44.277,
+"end": 44.516
+},
+{
+"word": "down.",
+"start": 44.516,
+"end": 44.827
+},
+{
+"word": "Thousands",
+"start": 45.24,
+"end": 45.423
+},
+{
+"word": "of",
+"start": 45.423,
+"end": 45.643
+},
+{
+"word": "old",
+"start": 45.643,
+"end": 45.845
+},
+{
+"word": "people",
+"start": 45.845,
+"end": 46.028
+},
+{
+"word": "sat",
+"start": 46.028,
+"end": 46.285
+},
+{
+"word": "quietly",
+"start": 46.313,
+"end": 46.67
+},
+{
+"word": "on",
+"start": 46.67,
+"end": 46.853
+},
+{
+"word": "the",
+"start": 46.853,
+"end": 46.963
+},
+{
+"word": "steps,",
+"start": 46.963,
+"end": 47.257
+},
+{
+"word": "going",
+"start": 47.385,
+"end": 47.55
+},
+{
+"word": "back",
+"start": 47.55,
+"end": 47.77
+},
+{
+"word": "toward",
+"start": 47.77,
+"end": 47.972
+},
+{
+"word": "the",
+"start": 47.972,
+"end": 48.137
+},
+{
+"word": "bottom.",
+"start": 48.137,
+"end": 48.357
+},
+{
+"word": "They",
+"start": 48.632,
+"end": 48.705
+},
+{
+"word": "were",
+"start": 48.705,
+"end": 48.834
+},
+{
+"word": "laughing,",
+"start": 48.834,
+"end": 49.109
+},
+{
+"word": "talking,",
+"start": 49.42,
+"end": 49.769
+},
+{
+"word": "holding",
+"start": 50.08,
+"end": 50.264
+},
+{
+"word": "hands.",
+"start": 50.264,
+"end": 50.667
+},
+{
+"word": "Grandpa",
+"start": 50.887,
+"end": 51.272
+},
+{
+"word": "spotted",
+"start": 51.272,
+"end": 51.529
+},
+{
+"word": "me",
+"start": 51.529,
+"end": 51.749
+},
+{
+"word": "and",
+"start": 51.749,
+"end": 51.877
+},
+{
+"word": "smiled.",
+"start": 51.877,
+"end": 52.152
+},
+{
+"word": "You",
+"start": 52.555,
+"end": 52.629
+},
+{
+"word": "dropped",
+"start": 52.629,
+"end": 52.849
+},
+{
+"word": "your",
+"start": 52.849,
+"end": 52.977
+},
+{
+"word": "toy,",
+"start": 52.977,
+"end": 53.197
+},
+{
+"word": "buddy,",
+"start": 53.27,
+"end": 53.454
+},
+{
+"word": "he",
+"start": 53.619,
+"end": 53.747
+},
+{
+"word": "said.",
+"start": 53.747,
+"end": 53.967
+},
+{
+"word": "Not",
+"start": 54.279,
+"end": 54.389
+},
+{
+"word": "yet,",
+"start": 54.389,
+"end": 54.627
+},
+{
+"word": "I",
+"start": 54.792,
+"end": 54.939
+},
+{
+"word": "answered.",
+"start": 54.939,
+"end": 55.159
+},
+{
+"word": "You",
+"start": 55.544,
+"end": 55.672
+},
+{
+"word": "will.",
+"start": 55.672,
+"end": 55.947
+},
+{
+"word": "My",
+"start": 56.277,
+"end": 56.369
+},
+{
+"word": "toy",
+"start": 56.369,
+"end": 56.571
+},
+{
+"word": "truck",
+"start": 56.571,
+"end": 56.772
+},
+{
+"word": "slipped",
+"start": 56.772,
+"end": 57.066
+},
+{
+"word": "from",
+"start": 57.066,
+"end": 57.267
+},
+{
+"word": "my",
+"start": 57.267,
+"end": 57.396
+},
+{
+"word": "pocket",
+"start": 57.396,
+"end": 57.689
+},
+{
+"word": "and",
+"start": 57.689,
+"end": 57.891
+},
+{
+"word": "tumbled",
+"start": 57.891,
+"end": 58.221
+},
+{
+"word": "into",
+"start": 58.221,
+"end": 58.422
+},
+{
+"word": "the",
+"start": 58.422,
+"end": 58.569
+},
+{
+"word": "dark.",
+"start": 58.569,
+"end": 58.807
+},
+{
+"word": "Then,",
+"start": 59.192,
+"end": 59.284
+},
+{
+"word": "he",
+"start": 59.431,
+"end": 59.541
+},
+{
+"word": "pointed",
+"start": 59.541,
+"end": 59.742
+},
+{
+"word": "far",
+"start": 59.88,
+"end": 60.091
+},
+{
+"word": "below.",
+"start": 60.091,
+"end": 60.366
+},
+{
+"word": "At",
+"start": 60.696,
+"end": 60.769
+},
+{
+"word": "the",
+"start": 60.769,
+"end": 60.898
+},
+{
+"word": "bottom,",
+"start": 60.898,
+"end": 61.136
+},
+{
+"word": "a",
+"start": 61.319,
+"end": 61.429
+},
+{
+"word": "baby",
+"start": 61.429,
+"end": 61.649
+},
+{
+"word": "cried",
+"start": 61.649,
+"end": 61.924
+},
+{
+"word": "on",
+"start": 61.924,
+"end": 62.108
+},
+{
+"word": "step",
+"start": 62.108,
+"end": 62.291
+},
+{
+"word": "one.",
+"start": 62.291,
+"end": 62.584
+},
+{
+"word": "Everyone",
+"start": 62.859,
+"end": 63.153
+},
+{
+"word": "down",
+"start": 63.153,
+"end": 63.373
+},
+{
+"word": "here",
+"start": 63.373,
+"end": 63.556
+},
+{
+"word": "sighed.",
+"start": 63.556,
+"end": 63.923
+},
+{
+"word": "We're",
+"start": 64.326,
+"end": 64.491
+},
+{
+"word": "nearly",
+"start": 64.491,
+"end": 64.729
+},
+{
+"word": "home.",
+"start": 64.729,
+"end": 65.059
+},
+{
+"word": "I",
+"start": 65.408,
+"end": 65.499
+},
+{
+"word": "woke",
+"start": 65.499,
+"end": 65.646
+},
+{
+"word": "up",
+"start": 65.646,
+"end": 65.811
+},
+{
+"word": "on",
+"start": 65.811,
+"end": 65.939
+},
+{
+"word": "my",
+"start": 65.939,
+"end": 66.068
+},
+{
+"word": "own",
+"start": 66.068,
+"end": 66.214
+},
+{
+"word": "step.",
+"start": 66.214,
+"end": 66.508
+},
+{
+"word": "That",
+"start": 66.838,
+"end": 66.948
+},
+{
+"word": "morning,",
+"start": 66.948,
+"end": 67.205
+},
+{
+"word": "my",
+"start": 67.425,
+"end": 67.516
+},
+{
+"word": "baby",
+"start": 67.516,
+"end": 67.718
+},
+{
+"word": "sister",
+"start": 67.718,
+"end": 67.92
+},
+{
+"word": "was",
+"start": 67.92,
+"end": 68.176
+},
+{
+"word": "born.",
+"start": 68.176,
+"end": 68.378
+},
+{
+"word": "She",
+"start": 68.69,
+"end": 68.8
+},
+{
+"word": "stared",
+"start": 68.8,
+"end": 69.056
+},
+{
+"word": "at",
+"start": 69.056,
+"end": 69.203
+},
+{
+"word": "me.",
+"start": 69.203,
+"end": 69.368
+},
+{
+"word": "Then",
+"start": 69.588,
+"end": 69.698
+},
+{
+"word": "she",
+"start": 69.698,
+"end": 69.845
+},
+{
+"word": "giggled",
+"start": 69.845,
+"end": 70.156
+},
+{
+"word": "and",
+"start": 70.156,
+"end": 70.34
+},
+{
+"word": "opened",
+"start": 70.34,
+"end": 70.578
+},
+{
+"word": "her",
+"start": 70.578,
+"end": 70.761
+},
+{
+"word": "tiny",
+"start": 70.761,
+"end": 71.0
+},
+{
+"word": "hand.",
+"start": 71.0,
+"end": 71.33
+},
+{
+"word": "She",
+"start": 71.623,
+"end": 71.733
+},
+{
+"word": "was",
+"start": 71.733,
+"end": 71.825
+},
+{
+"word": "holding",
+"start": 71.861,
+"end": 72.136
+},
+{
+"word": "my",
+"start": 72.136,
+"end": 72.338
+},
+{
+"word": "toy.",
+"start": 72.338,
+"end": 72.558
+}
+]
