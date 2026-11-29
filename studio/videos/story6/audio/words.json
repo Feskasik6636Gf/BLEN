@@ -1,0 +1,902 @@
+[
+{
+"word": "In",
+"start": 0.0,
+"end": 0.118
+},
+{
+"word": "this",
+"start": 0.118,
+"end": 0.27
+},
+{
+"word": "town,",
+"start": 0.27,
+"end": 0.523
+},
+{
+"word": "every",
+"start": 0.743,
+"end": 1.013
+},
+{
+"word": "family",
+"start": 1.038,
+"end": 1.283
+},
+{
+"word": "has",
+"start": 1.283,
+"end": 1.502
+},
+{
+"word": "a",
+"start": 1.502,
+"end": 1.755
+},
+{
+"word": "giant",
+"start": 1.755,
+"end": 1.958
+},
+{
+"word": "thing",
+"start": 2.11,
+"end": 2.329
+},
+{
+"word": "living",
+"start": 2.372,
+"end": 2.583
+},
+{
+"word": "in",
+"start": 2.583,
+"end": 2.751
+},
+{
+"word": "the",
+"start": 2.751,
+"end": 2.836
+},
+{
+"word": "basement.",
+"start": 2.836,
+"end": 3.106
+},
+{
+"word": "You",
+"start": 3.443,
+"end": 3.528
+},
+{
+"word": "must",
+"start": 3.528,
+"end": 3.68
+},
+{
+"word": "feed",
+"start": 3.68,
+"end": 3.882
+},
+{
+"word": "it",
+"start": 3.882,
+"end": 4.017
+},
+{
+"word": "every",
+"start": 4.017,
+"end": 4.304
+},
+{
+"word": "night",
+"start": 4.304,
+"end": 4.507
+},
+{
+"word": "at",
+"start": 4.507,
+"end": 4.709
+},
+{
+"word": "9.",
+"start": 4.709,
+"end": 4.946
+},
+{
+"word": "Our",
+"start": 5.165,
+"end": 5.334
+},
+{
+"word": "thing",
+"start": 5.334,
+"end": 5.52
+},
+{
+"word": "eats",
+"start": 5.52,
+"end": 5.773
+},
+{
+"word": "broccoli,",
+"start": 5.79,
+"end": 6.043
+},
+{
+"word": "old",
+"start": 6.423,
+"end": 6.524
+},
+{
+"word": "shoes,",
+"start": 6.524,
+"end": 6.845
+},
+{
+"word": "and",
+"start": 7.047,
+"end": 7.283
+},
+{
+"word": "dad's",
+"start": 7.283,
+"end": 7.553
+},
+{
+"word": "bad",
+"start": 7.553,
+"end": 7.705
+},
+{
+"word": "jokes.",
+"start": 7.705,
+"end": 8.009
+},
+{
+"word": "It",
+"start": 8.279,
+"end": 8.414
+},
+{
+"word": "purrs",
+"start": 8.414,
+"end": 8.803
+},
+{
+"word": "when",
+"start": 8.803,
+"end": 8.921
+},
+{
+"word": "it's",
+"start": 8.921,
+"end": 9.056
+},
+{
+"word": "happy.",
+"start": 9.056,
+"end": 9.275
+},
+{
+"word": "Tarasic's",
+"start": 9.63,
+"end": 9.967
+},
+{
+"word": "family",
+"start": 9.967,
+"end": 10.119
+},
+{
+"word": "feeds",
+"start": 10.178,
+"end": 10.389
+},
+{
+"word": "theirs",
+"start": 10.389,
+"end": 10.625
+},
+{
+"word": "pancakes.",
+"start": 10.625,
+"end": 11.047
+},
+{
+"word": "Theirs",
+"start": 11.427,
+"end": 11.697
+},
+{
+"word": "is",
+"start": 11.697,
+"end": 11.765
+},
+{
+"word": "the",
+"start": 11.765,
+"end": 11.917
+},
+{
+"word": "size",
+"start": 11.917,
+"end": 12.136
+},
+{
+"word": "of",
+"start": 12.136,
+"end": 12.237
+},
+{
+"word": "a",
+"start": 12.237,
+"end": 12.372
+},
+{
+"word": "bus.",
+"start": 12.372,
+"end": 12.643
+},
+{
+"word": "Ours",
+"start": 13.022,
+"end": 13.14
+},
+{
+"word": "is",
+"start": 13.14,
+"end": 13.309
+},
+{
+"word": "the",
+"start": 13.309,
+"end": 13.427
+},
+{
+"word": "size",
+"start": 13.427,
+"end": 13.562
+},
+{
+"word": "of",
+"start": 13.562,
+"end": 13.697
+},
+{
+"word": "a",
+"start": 13.697,
+"end": 13.748
+},
+{
+"word": "car,",
+"start": 13.748,
+"end": 13.984
+},
+{
+"word": "because",
+"start": 14.204,
+"end": 14.423
+},
+{
+"word": "mom",
+"start": 14.423,
+"end": 14.626
+},
+{
+"word": "forgets",
+"start": 14.626,
+"end": 14.997
+},
+{
+"word": "Tuesdays.",
+"start": 14.997,
+"end": 15.385
+},
+{
+"word": "Mrs.",
+"start": 15.765,
+"end": 15.816
+},
+{
+"word": "Dunell",
+"start": 15.985,
+"end": 16.153
+},
+{
+"word": "once",
+"start": 16.153,
+"end": 16.39
+},
+{
+"word": "skipped",
+"start": 16.39,
+"end": 16.677
+},
+{
+"word": "a",
+"start": 16.677,
+"end": 16.812
+},
+{
+"word": "week.",
+"start": 16.812,
+"end": 16.964
+},
+{
+"word": "Her",
+"start": 17.217,
+"end": 17.318
+},
+{
+"word": "kitchen",
+"start": 17.318,
+"end": 17.538
+},
+{
+"word": "vanished.",
+"start": 17.622,
+"end": 17.993
+},
+{
+"word": "Dad",
+"start": 18.348,
+"end": 18.483
+},
+{
+"word": "says,",
+"start": 18.483,
+"end": 18.719
+},
+{
+"word": "never",
+"start": 18.989,
+"end": 19.141
+},
+{
+"word": "go",
+"start": 19.141,
+"end": 19.344
+},
+{
+"word": "lower",
+"start": 19.344,
+"end": 19.563
+},
+{
+"word": "than",
+"start": 19.563,
+"end": 19.715
+},
+{
+"word": "the",
+"start": 19.715,
+"end": 19.833
+},
+{
+"word": "fourth",
+"start": 19.833,
+"end": 20.036
+},
+{
+"word": "step.",
+"start": 20.036,
+"end": 20.339
+},
+{
+"word": "Last",
+"start": 20.677,
+"end": 20.812
+},
+{
+"word": "night,",
+"start": 20.812,
+"end": 21.015
+},
+{
+"word": "I",
+"start": 21.167,
+"end": 21.335
+},
+{
+"word": "counted",
+"start": 21.335,
+"end": 21.521
+},
+{
+"word": "the",
+"start": 21.521,
+"end": 21.656
+},
+{
+"word": "food.",
+"start": 21.656,
+"end": 21.875
+},
+{
+"word": "There",
+"start": 21.875,
+"end": 22.196
+},
+{
+"word": "were",
+"start": 22.196,
+"end": 22.382
+},
+{
+"word": "19",
+"start": 22.382,
+"end": 22.821
+},
+{
+"word": "houses",
+"start": 22.821,
+"end": 23.141
+},
+{
+"word": "on",
+"start": 23.141,
+"end": 23.344
+},
+{
+"word": "our",
+"start": 23.344,
+"end": 23.462
+},
+{
+"word": "street,",
+"start": 23.462,
+"end": 23.682
+},
+{
+"word": "19",
+"start": 24.061,
+"end": 24.264
+},
+{
+"word": "dinners,",
+"start": 24.264,
+"end": 24.601
+},
+{
+"word": "19",
+"start": 24.981,
+"end": 25.268
+},
+{
+"word": "things.",
+"start": 25.437,
+"end": 25.724
+},
+{
+"word": "But",
+"start": 26.062,
+"end": 26.146
+},
+{
+"word": "the",
+"start": 26.146,
+"end": 26.247
+},
+{
+"word": "purring",
+"start": 26.247,
+"end": 26.568
+},
+{
+"word": "came",
+"start": 26.568,
+"end": 26.77
+},
+{
+"word": "from",
+"start": 26.77,
+"end": 26.905
+},
+{
+"word": "only",
+"start": 26.905,
+"end": 27.159
+},
+{
+"word": "one",
+"start": 27.159,
+"end": 27.429
+},
+{
+"word": "place.",
+"start": 27.429,
+"end": 27.716
+},
+{
+"word": "So,",
+"start": 28.095,
+"end": 28.214
+},
+{
+"word": "I",
+"start": 28.399,
+"end": 28.551
+},
+{
+"word": "went",
+"start": 28.551,
+"end": 28.669
+},
+{
+"word": "down,",
+"start": 28.669,
+"end": 28.939
+},
+{
+"word": "past",
+"start": 29.159,
+"end": 29.361
+},
+{
+"word": "the",
+"start": 29.361,
+"end": 29.53
+},
+{
+"word": "fourth",
+"start": 29.53,
+"end": 29.682
+},
+{
+"word": "step,",
+"start": 29.682,
+"end": 29.986
+},
+{
+"word": "the",
+"start": 30.256,
+"end": 30.324
+},
+{
+"word": "fifth,",
+"start": 30.332,
+"end": 30.543
+},
+{
+"word": "the",
+"start": 30.914,
+"end": 30.965
+},
+{
+"word": "tenth.",
+"start": 30.965,
+"end": 31.218
+},
+{
+"word": "The",
+"start": 31.556,
+"end": 31.64
+},
+{
+"word": "basement",
+"start": 31.64,
+"end": 31.876
+},
+{
+"word": "had",
+"start": 31.876,
+"end": 32.197
+},
+{
+"word": "no",
+"start": 32.197,
+"end": 32.383
+},
+{
+"word": "floor,",
+"start": 32.383,
+"end": 32.67
+},
+{
+"word": "just",
+"start": 32.923,
+"end": 33.058
+},
+{
+"word": "a",
+"start": 33.058,
+"end": 33.21
+},
+{
+"word": "tunnel",
+"start": 33.21,
+"end": 33.396
+},
+{
+"word": "of",
+"start": 33.396,
+"end": 33.632
+},
+{
+"word": "warm,",
+"start": 33.632,
+"end": 33.953
+},
+{
+"word": "wet",
+"start": 34.003,
+"end": 34.239
+},
+{
+"word": "walls.",
+"start": 34.239,
+"end": 34.645
+},
+{
+"word": "I",
+"start": 34.915,
+"end": 35.016
+},
+{
+"word": "followed",
+"start": 35.016,
+"end": 35.218
+},
+{
+"word": "the",
+"start": 35.218,
+"end": 35.37
+},
+{
+"word": "pipes.",
+"start": 35.37,
+"end": 35.556
+},
+{
+"word": "Every",
+"start": 35.927,
+"end": 36.113
+},
+{
+"word": "house's",
+"start": 36.113,
+"end": 36.451
+},
+{
+"word": "pipe",
+"start": 36.451,
+"end": 36.653
+},
+{
+"word": "connected",
+"start": 36.653,
+"end": 36.906
+},
+{
+"word": "to",
+"start": 36.906,
+"end": 37.126
+},
+{
+"word": "a",
+"start": 37.126,
+"end": 37.295
+},
+{
+"word": "huge",
+"start": 37.295,
+"end": 37.48
+},
+{
+"word": "room.",
+"start": 37.48,
+"end": 37.835
+},
+{
+"word": "Inside,",
+"start": 38.215,
+"end": 38.215
+},
+{
+"word": "one",
+"start": 38.552,
+"end": 38.704
+},
+{
+"word": "enormous",
+"start": 38.704,
+"end": 39.177
+},
+{
+"word": "creature",
+"start": 39.177,
+"end": 39.632
+},
+{
+"word": "lay",
+"start": 39.632,
+"end": 39.818
+},
+{
+"word": "breathing.",
+"start": 39.818,
+"end": 40.105
+},
+{
+"word": "It",
+"start": 40.392,
+"end": 40.51
+},
+{
+"word": "stirred.",
+"start": 40.51,
+"end": 40.797
+},
+{
+"word": "Then,",
+"start": 41.135,
+"end": 41.32
+},
+{
+"word": "I",
+"start": 41.489,
+"end": 41.624
+},
+{
+"word": "noticed",
+"start": 41.624,
+"end": 41.776
+},
+{
+"word": "the",
+"start": 41.776,
+"end": 41.979
+},
+{
+"word": "ceiling.",
+"start": 41.979,
+"end": 42.198
+},
+{
+"word": "It",
+"start": 42.451,
+"end": 42.536
+},
+{
+"word": "was",
+"start": 42.536,
+"end": 42.62
+},
+{
+"word": "lined",
+"start": 42.62,
+"end": 42.873
+},
+{
+"word": "with",
+"start": 42.873,
+"end": 43.076
+},
+{
+"word": "tiny",
+"start": 43.076,
+"end": 43.396
+},
+{
+"word": "windows.",
+"start": 43.396,
+"end": 43.768
+},
+{
+"word": "Our",
+"start": 44.148,
+"end": 44.283
+},
+{
+"word": "windows.",
+"start": 44.283,
+"end": 44.586
+},
+{
+"word": "Our",
+"start": 44.966,
+"end": 45.118
+},
+{
+"word": "street.",
+"start": 45.118,
+"end": 45.489
+},
+{
+"word": "Our",
+"start": 45.81,
+"end": 45.945
+},
+{
+"word": "town.",
+"start": 45.945,
+"end": 46.266
+},
+{
+"word": "We",
+"start": 46.561,
+"end": 46.705
+},
+{
+"word": "were",
+"start": 46.705,
+"end": 46.823
+},
+{
+"word": "not",
+"start": 46.823,
+"end": 46.941
+},
+{
+"word": "living",
+"start": 46.941,
+"end": 47.127
+},
+{
+"word": "on",
+"start": 47.127,
+"end": 47.312
+},
+{
+"word": "top",
+"start": 47.312,
+"end": 47.498
+},
+{
+"word": "of",
+"start": 47.498,
+"end": 47.633
+},
+{
+"word": "it.",
+"start": 47.633,
+"end": 47.819
+},
+{
+"word": "We",
+"start": 47.954,
+"end": 48.072
+},
+{
+"word": "were",
+"start": 48.072,
+"end": 48.19
+},
+{
+"word": "inside",
+"start": 48.19,
+"end": 48.629
+},
+{
+"word": "it.",
+"start": 48.756,
+"end": 48.916
+},
+{
+"word": "And",
+"start": 49.119,
+"end": 49.186
+},
+{
+"word": "its",
+"start": 49.186,
+"end": 49.287
+},
+{
+"word": "mouth",
+"start": 49.287,
+"end": 49.574
+},
+{
+"word": "was",
+"start": 49.718,
+"end": 49.912
+},
+{
+"word": "opening.",
+"start": 49.929,
+"end": 50.233
+}
+]

@@ -1,0 +1,2 @@
+tighten: 10 gaps over 0.45s, removed 0.82s
+retempo x1.1849: 181.5 wpm -> 215.0 wpm, 59.52s -> 50.23s
