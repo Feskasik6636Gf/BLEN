@@ -1,0 +1,42 @@
+name: Render video
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "ID композиции (Main, Demo...)"
+        default: "Main"
+      frames:
+        description: "Диапазон кадров, напр. 0-179 (пусто = весь ролик)"
+        default: ""
+      name:
+        description: "Имя файла без .mp4"
+        default: "render"
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: mechanism-video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: mechanism-video/package-lock.json
+      - run: npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        working-directory: .
+      - name: Render
+        run: |
+          mkdir -p out
+          EXTRA=""
+          if [ -n "${{ inputs.frames }}" ]; then EXTRA="--frames=${{ inputs.frames }}"; fi
+          npx remotion render src/index.ts "${{ inputs.composition }}" "out/${{ inputs.name }}.mp4" \
+            --concurrency=$(nproc) --gl=angle --crf=18 --timeout=120000 $EXTRA
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.name }}
+          path: mechanism-video/out/${{ inputs.name }}.mp4
+          retention-days: 14
