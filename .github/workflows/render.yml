@@ -1,5 +1,8 @@
 name: Render video
 on:
+  push:
+    branches: [claude/ku-5x69dp]
+    paths: ['render-request.txt']
   workflow_dispatch:
     inputs:
       composition:
@@ -33,10 +36,10 @@ jobs:
           mkdir -p out
           EXTRA=""
           if [ -n "${{ inputs.frames }}" ]; then EXTRA="--frames=${{ inputs.frames }}"; fi
-          npx remotion render src/index.ts "${{ inputs.composition }}" "out/${{ inputs.name }}.mp4" \
+          npx remotion render src/index.ts "${{ inputs.composition || 'Main' }}" "out/${{ inputs.name || 'render' }}.mp4" \
             --concurrency=$(nproc) --gl=angle --crf=18 --timeout=120000 $EXTRA
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.name }}
-          path: mechanism-video/out/${{ inputs.name }}.mp4
+          name: ${{ inputs.name || 'render' }}
+          path: mechanism-video/out/${{ inputs.name || 'render' }}.mp4
           retention-days: 14
