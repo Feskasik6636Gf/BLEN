@@ -37,7 +37,7 @@ jobs:
           EXTRA=""
           if [ -n "${{ inputs.frames }}" ]; then EXTRA="--frames=${{ inputs.frames }}"; fi
           npx remotion render src/index.ts "${{ inputs.composition || 'Main' }}" "out/${{ inputs.name || 'render' }}.mp4" \
-            --concurrency=$(nproc) --gl=angle --crf=18 --timeout=120000 $EXTRA
+            --concurrency=$(nproc) --gl=swangle --crf=18 --timeout=120000 $EXTRA
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.name || 'render' }}
