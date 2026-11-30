@@ -41,7 +41,7 @@ for m in E.get('music',[]):
     mu=load(tmp); fl=min(len(mu)//2,int(.8*SR)); mu[:fl]*=np.linspace(0,1,fl); mu[-fl:]*=np.linspace(1,0,fl)
     put(music,mu,t0,1)
 # Громкость (просьба пользователя): эффекты x0.3, фон x0.05; фон затихает в паузах голоса.
-FX_GAIN=0.3; AMB_GAIN=0.05; MUSIC_GAIN=0.14
+FX_GAIN=0.1; AMB_GAIN=0.0167; MUSIC_GAIN=0.14
 if np.abs(voice).max()>0:
     w=int(.05*SR); ve=np.sqrt(np.convolve(voice**2,np.ones(w)/w,'same')); act=np.clip(ve/0.02,0,1)
     sm=np.convolve(act,np.ones(int(.3*SR))/int(.3*SR),'same'); duck=1-.65*sm          # музыка: под голосом тише
