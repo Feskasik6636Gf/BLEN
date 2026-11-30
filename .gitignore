@@ -5,3 +5,7 @@ review/
 *.log
 shots.sh
 sheet.py
+project/lib/*.wav
+project/lib/*.mp3
+project/lib/*.html
+project/photos/cand/
