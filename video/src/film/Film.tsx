@@ -1,6 +1,5 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, interpolate} from 'remotion';
-import {Subtitles} from '../engine/Subtitles';
 import {FPS} from '../engine/util';
 import {buildShots, renderShot, words, FILM_FRAMES as FF, findWord, frameOf, Shot, ShotDef} from './kit';
 import {SHOTS_A} from './shotsA';
@@ -67,7 +66,6 @@ export const Film: React.FC = () => {
   return (
     <AbsoluteFill style={{background: '#120806'}}>
       {renderShot(sh, f, d)}
-      <Subtitles frame={frame} words={words} />
       <Audio src={staticFile('audio/voice.mp3')} volume={1} />
       <Audio src={staticFile('audio/music.mp3')} volume={mv} />
       {AMBS.map((a, i) => (

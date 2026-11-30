@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 env:
   CHUNK: 900
@@ -98,3 +98,10 @@ jobs:
           path: final.mp4
           retention-days: 14
           compression-level: 0
+      - name: Черновик релиза с готовым mp4 (виден только владельцам репозитория)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete alexander-film-v2 --yes --repo "${{ github.repository }}" 2>/dev/null || true
+          gh release create alexander-film-v2 final.mp4 --draft --repo "${{ github.repository }}" \
+            --title "Александр Македонский (16:9), без субтитров" --notes "Готовый ролик без субтитров, плашки только на ключевых местах."

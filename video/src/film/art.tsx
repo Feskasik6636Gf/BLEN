@@ -462,7 +462,12 @@ export const Dust: React.FC<{frame: number; k?: number; col?: string}> = ({frame
 );
 
 /* ------------------------------ ПЛАШКА С ТЕКСТОМ ------------------------------ */
+/** Плашки только там, где они нужны: ключевые цифры, названия, даты и вопрос зрителю. */
+const KEEP = new Set(['YOU ARE ALEXANDER', '356 BCE', 'ARISTOTLE', 'BUCEPHALUS', '37,000', 'DARIUS III', 'THE GORDIAN KNOT', 'ISSUS', '100,000', '40,000',
+  'TYRE', '7 MONTHS', 'ALEXANDRIA', 'GAUGAMELA', 'INDIA', '"LIKE A KING"', '10,000 MILES', '3 DAYS', '"WE GO HOME"', 'JUNE 323 BCE', '32', '?',
+  'TURN BACK?', 'ONE STEP FURTHER?', 'LIKE  AND  SUBSCRIBE']);
 export const Card: React.FC<{f: number; top: string; bottom?: string; pos?: 'top' | 'mid' | 'low'; out?: number; size?: number; dx?: number}> = ({f, top, bottom, pos = 'top', out = 9999, size = 96, dx = 0}) => {
+  if (!KEEP.has(top)) return null;
   const k = easeOutBack(clamp((f + 2) / 9));
   const o = (1 - clamp((f - out) / 7)) * clamp((f + 3) / 4);
   const y = pos === 'top' ? 110 : pos === 'mid' ? 340 : 600;

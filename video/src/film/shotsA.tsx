@@ -14,7 +14,7 @@ const CROWD_COL = '#3A2014';
 
 export const SHOTS_A: ShotDef[] = [
   /* ============================ ХУК ============================ */
-  {at: 0, sc: 'forum', o: {time: 'dusk'}, cam: CW(540, 1.0, 50), blurIn: false, sfx: [["you're 20", 'sting', 0.6]],
+  {at: 0, sc: 'forum', o: {time: 'dusk'}, cam: CW(540, 1.0, 50), lower: 130, blurIn: false, sfx: [["you're 20", 'sting', 0.6]],
     pre: ({f}) => <Crowd y={1430} n={16} gap={125} s={0.85} f={f} col={CROWD_COL} />,
     ch: [P('alex', 'alexKing', 250, 'neutral', {s: 0.92, lx: 1, e2: ['stabbed', 'fear']}), P('phil', 'philipRobe', 700, 'smug', {s: 0.98, lx: 1, to: 640, e2: ['stabbed', 'surprised']}),
       P('bride', 'queen', 1000, 'neutral', {s: 0.85, lx: 1}), P('groom', 'courtier', 1220, 'neutral', {s: 0.85, lx: 1})],
