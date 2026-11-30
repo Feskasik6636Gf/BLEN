@@ -1,0 +1,10 @@
+import {buildShots, words, frameOf} from './kit';
+import {SHOTS_A} from './shotsA';
+import {SHOTS_B} from './shotsB';
+import {SHOTS_C} from './shotsC';
+const S = buildShots([...SHOTS_A, ...SHOTS_B, ...SHOTS_C]);
+let prev = 0;
+const out: string[] = [];
+S.forEach((s, i) => { const d = (S[i + 1]?.from ?? s.from + 60) - s.from; out.push(`${i}\t${s.from}\t${(d/30).toFixed(1)}s\t${words[s.wi].w}`); prev = s.from; });
+console.log(out.join('\n'));
+console.log('shots', S.length);

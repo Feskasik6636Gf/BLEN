@@ -1,0 +1,23 @@
+{
+  "name": "you-in-history",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Film out/film.mp4 --concurrency=4",
+    "gallery": "node tools/stills.mjs Gallery 15,45,75,105,135,165,195,225,255,285 out/gallery 0.5",
+    "eras": "node tools/stills.mjs Eras 20,65,110,155,200,245,290,335,380,425 out/eras 0.5"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.31",
+    "typescript": "5.9.3"
+  }
+}

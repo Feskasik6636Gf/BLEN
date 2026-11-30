@@ -1,0 +1,7 @@
+Fonts in this folder are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+PlayfairDisplay.ttf - Playfair Display, Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display)
+Montserrat.ttf - Montserrat, Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+The fonts may be used, studied, modified and redistributed freely as long as they are not sold by themselves.
+Full license text: https://openfontlicense.org/open-font-license-official-text/

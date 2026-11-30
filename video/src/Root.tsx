@@ -1,0 +1,18 @@
+import React from 'react';
+import {Composition} from 'remotion';
+import {Film, FILM_FRAMES} from './film/Film';
+import {Gallery, GALLERY_FRAMES} from './film/Gallery';
+import {Eras, ERAS_FRAMES} from './film/Eras';
+import {Lab, LAB_FRAMES} from './film/Lab';
+import {loadFonts} from './engine/fonts';
+
+loadFonts();
+// Film — ролик; Gallery — витрина движка (типажи, эмоции, предметы); Eras — по одной характерной сцене с двумя куклами на эпоху.
+export const Root: React.FC = () => (
+  <>
+    <Composition id="Film" component={Film} durationInFrames={FILM_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Gallery" component={Gallery} durationInFrames={GALLERY_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Eras" component={Eras} durationInFrames={ERAS_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Lab" component={Lab} durationInFrames={LAB_FRAMES} fps={30} width={1920} height={1080} />
+  </>
+);
