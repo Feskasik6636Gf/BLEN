@@ -27,7 +27,7 @@ jobs:
           MODE="${{ github.event.inputs.mode }}"
           [ -z "$MODE" ] && MODE=$(head -n1 render-trigger.txt | tr -d '[:space:]')
           N=$(( (FRAMES_TOTAL + CHUNK - 1) / CHUNK ))
-          if [ "$MODE" = "test" ]; then LIST="[0,10,20]"; else LIST=$(python3 -c "print(list(range($N)))"); fi
+          if [ "$MODE" = "test" ]; then LIST="[0]"; else LIST=$(python3 -c "print(list(range($N)))"); fi
           echo "mode=$MODE list=$LIST"
           echo "matrix={\"chunk\":$LIST}" >> "$GITHUB_OUTPUT"
 
@@ -50,7 +50,7 @@ jobs:
         run: |
           S=$(( ${{ matrix.chunk }} * CHUNK )); E=$(( S + CHUNK - 1 )); [ $E -ge $FRAMES_TOTAL ] && E=$(( FRAMES_TOTAL - 1 ))
           mkdir -p out
-          npx remotion render Film out/chunk_$(printf %03d ${{ matrix.chunk }}).mp4 --frames=$S-$E --muted --gl=angle --concurrency=4 --codec=h264 --crf=18 --pixel-format=yuv420p
+          npx remotion render Film out/chunk_$(printf %03d ${{ matrix.chunk }}).mp4 --frames=$S-$E --muted --gl=swangle --chrome-mode=chrome-for-testing --concurrency=4 --codec=h264 --crf=18 --pixel-format=yuv420p
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.chunk }}
