@@ -9,6 +9,7 @@ on:
       - 'video/assemble/**'
       - 'video/tools/assemble.sh'
       - 'video/tools/mix_audio.py'
+      - '.github/workflows/assemble-video.yml'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +30,8 @@ jobs:
           merge-multiple: true
           run-id: ${{ steps.r.outputs.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: bash video/tools/assemble.sh parts
       - uses: actions/upload-artifact@v4
         with:
