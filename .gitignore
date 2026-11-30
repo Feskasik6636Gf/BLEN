@@ -1,0 +1,7 @@
+node_modules/
+film/node_modules/
+film/out/
+review/
+*.log
+shots.sh
+sheet.py

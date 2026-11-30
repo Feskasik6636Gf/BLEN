@@ -1,0 +1,95 @@
+name: render-film
+
+# Запуск: изменить файл render-trigger.txt в ветке claude/ku-8vi5br (первая строка: all | test)
+on:
+  push:
+    branches: [claude/ku-8vi5br]
+    paths: ["render-trigger.txt"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "all | test"
+        default: "all"
+
+env:
+  FRAMES_TOTAL: 51342     # 855.7 c * 60 fps
+  CHUNK: 1800             # 30 c на кусок
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          [ -z "$MODE" ] && MODE=$(head -n1 render-trigger.txt | tr -d '[:space:]')
+          N=$(( (FRAMES_TOTAL + CHUNK - 1) / CHUNK ))
+          if [ "$MODE" = "test" ]; then LIST="[0,10,20]"; else LIST=$(python3 -c "print(list(range($N)))"); fi
+          echo "mode=$MODE list=$LIST"
+          echo "matrix={\"chunk\":$LIST}" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: film/package-lock.json }
+      - name: Install
+        working-directory: film
+        run: npm ci --no-audit --no-fund
+      - name: Render chunk ${{ matrix.chunk }}
+        working-directory: film
+        run: |
+          S=$(( ${{ matrix.chunk }} * CHUNK )); E=$(( S + CHUNK - 1 )); [ $E -ge $FRAMES_TOTAL ] && E=$(( FRAMES_TOTAL - 1 ))
+          mkdir -p out
+          npx remotion render Film out/chunk_$(printf %03d ${{ matrix.chunk }}).mp4 --frames=$S-$E --muted --gl=angle --concurrency=4 --codec=h264 --crf=18 --pixel-format=yuv420p
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: film/out/chunk_*.mp4
+          retention-days: 3
+          compression-level: 0
+
+  assemble:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "chunk-*", path: chunks, merge-multiple: true }
+      - name: Concat + audio + phone copy
+        run: |
+          sudo apt-get install -y ffmpeg >/dev/null 2>&1 || true
+          ls -la chunks
+          ( cd chunks && for f in $(ls chunk_*.mp4 | sort); do echo "file '$PWD/$f'"; done ) > list.txt
+          mkdir -p final
+          if [ -f audio/final_mix.m4a ]; then
+            ffmpeg -y -v error -f concat -safe 0 -i list.txt -i audio/final_mix.m4a -map 0:v -map 1:a -c:v copy -c:a copy -movflags +faststart final/bestiary_immortals.mp4
+          else
+            ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy -movflags +faststart final/bestiary_immortals.mp4
+          fi
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 final/bestiary_immortals.mp4)
+          echo "duration $DUR"
+          # phone copy < 30 MB (2-pass, bitrate from duration, retry lower if too big)
+          VK=$(python3 -c "d=$DUR; print(int((28*1024*1024*8)/d/1000 - 64))")
+          for try in 1 2 3; do
+            ffmpeg -y -v error -i final/bestiary_immortals.mp4 -vf scale=1280:-2 -c:v libx264 -preset slow -b:v ${VK}k -maxrate $((VK*13/10))k -bufsize $((VK*3))k -pass 1 -an -f null /dev/null
+            ffmpeg -y -v error -i final/bestiary_immortals.mp4 -vf scale=1280:-2 -c:v libx264 -preset slow -b:v ${VK}k -maxrate $((VK*13/10))k -bufsize $((VK*3))k -pass 2 -c:a aac -b:a 64k -ac 1 -movflags +faststart final/bestiary_immortals_phone.mp4
+            SZ=$(stat -c %s final/bestiary_immortals_phone.mp4); echo "phone size $SZ"
+            [ $SZ -lt 30000000 ] && break; VK=$((VK*85/100))
+          done
+          ls -la final
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bestiary-immortals-final
+          path: final/*.mp4
+          retention-days: 30
+          compression-level: 0
