@@ -1,0 +1,64 @@
+name: Render Ochered
+on:
+  workflow_dispatch:
+jobs:
+  chunks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [0, 1, 2, 3]
+    defaults:
+      run:
+        working-directory: ochered/remotion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install
+        run: |
+          npm ci --no-audit --no-fund
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 || true
+      - name: Render part
+        run: |
+          N=$(python3 -c "import json;w=json.load(open('src/words.json',encoding='utf8'));print(round((w[-1][1]+1.6)*30))")
+          STEP=$(( (N+3)/4 )); F0=$(( ${{ matrix.part }}*STEP )); F1=$(( F0+STEP-1 )); [ $F1 -ge $N ] && F1=$((N-1))
+          npx remotion bundle src/index.tsx --out-dir=build
+          mkdir -p out/cc
+          for try in 1 2 3; do
+            npx remotion render build Main out/cc/part${{ matrix.part }}.mp4 --muted --frames=$F0-$F1 --crf=16 --gl=angle --concurrency=4 --timeout=240000 && break
+          done
+          test -f out/cc/part${{ matrix.part }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part${{ matrix.part }}
+          path: ochered/remotion/out/cc/part${{ matrix.part }}.mp4
+          retention-days: 3
+  assemble:
+    needs: chunks
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ochered/remotion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: ochered/remotion/out/parts
+      - name: Install
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy
+      - name: Assemble
+        run: |
+          : > out/list.txt
+          for i in 0 1 2 3; do echo "file 'parts/part$i/part$i.mp4'" >> out/list.txt; done
+          ffmpeg -v error -y -f concat -safe 0 -i out/list.txt -c copy out/video.mp4
+          python3 aud.py
+          bash post.sh out/video.mp4 out/Ochered.mp4
+          ffmpeg -v error -y -i out/Ochered.mp4 -vf scale=1280:-2 -c:v libx264 -crf 27 -preset fast -c:a aac -b:a 112k -movflags +faststart out/Ochered_720p.mp4
+          ffmpeg -nostats -i out/Ochered.mp4 -af ebur128 -f null - 2>&1 | grep "I:" | tail -1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Ochered
+          path: |
+            ochered/remotion/out/Ochered.mp4
+            ochered/remotion/out/Ochered_720p.mp4
