@@ -67,7 +67,7 @@ jobs:
         with: { pattern: "chunk-*", path: chunks, merge-multiple: true }
       - name: Concat + audio + phone copy
         run: |
-          sudo apt-get install -y ffmpeg >/dev/null 2>&1 || true
+          sudo apt-get update -y >/dev/null 2>&1; sudo apt-get install -y ffmpeg >/dev/null 2>&1; ffmpeg -version | head -1
           ls -la chunks
           ( cd chunks && for f in $(ls chunk_*.mp4 | sort); do echo "file '$PWD/$f'"; done ) > list.txt
           mkdir -p final
