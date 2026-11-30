@@ -1,0 +1,33 @@
+const CH={
+ hero:'tema',
+ mara:{age:27,fig:'slim',hair:'long',hairCol:'#3a2418',outfit:'sweater',top:'#8a3a5a',pants:'#2b2b35',shoe:'#e8e8e8'},
+ luckyman:{age:58,fig:'boy',hair:'balding',hairCol:'#8a8a8a',outfit:'denim',top:'#5a6a7a',pants:'#3a3a40',acc:'stubble'},
+ suit1:{age:46,fig:'chubby',hair:'quiff',hairCol:'#2a2a2e',outfit:'suit',top:'#1f2a4a',pants:'#1f2a4a',acc:'sunglasses'},
+ neighbor:{age:62,fig:'chubby',hair:'bald',outfit:'cardigan',top:'#7a6a50',pants:'#4a4038',acc:'mustache'},
+ girl:'лили',
+ dad:{age:38,fig:'boy',hair:'cap',hairCol:'#2a2a2a',outfit:'coat',top:'#4a5a6a',pants:'#2b2b35'},
+ woman:{age:45,fig:'girl',hair:'bun2',hairCol:'#5a3a2a',outfit:'coat',top:'#b8b8c0',pants:'#4a4540',acc:'scarf'},
+ fan1:{age:22,fig:'girl',hair:'buns',hairCol:'#c04a7a',outfit:'hoodie2',top:'#6a4ab0',pants:'#2b2b35'},
+ fan2:{age:25,fig:'boy',hair:'mohawk',hairCol:'#2a2a2a',outfit:'jersey',top:'#2a7a5a',pants:'#2b2b35',acc:'headphones'},
+ chef:'шеф_луи',
+ judge:{age:55,fig:'chubby',hair:'bald',outfit:'suit',top:'#3a3a40',pants:'#3a3a40',acc:'glasses'},
+};
+const SC={
+ library:{set:'library',def:['hero'],at:{hero:[-1.2,5.3]},flip:{}},
+ teen:{set:'teenRoomDay',def:['hero'],at:{hero:[-.6,5.2]},flip:{}},
+ mall:{set:'mall',def:['hero'],at:{hero:[-1.2,5.2],luckyman:[1.8,5.8],suit1:[1.6,5.8]},flip:{luckyman:true,suit1:true}},
+ airport:{set:'airport',def:['hero'],at:{hero:[-1,5.2]},flip:{}},
+ rest:{set:'restaurant',def:['hero'],at:{hero:[-.8,5.2],chef:[1.8,6]},flip:{chef:true}},
+ living:{set:'livingRoom',def:['hero'],at:{hero:[-.6,5.2],neighbor:[1.8,5.6]},flip:{neighbor:true}},
+ pawn:{set:'recordStore',def:['hero'],at:{hero:[-.8,5.3]},flip:{}},
+ club:{set:'nightclub',def:['hero'],at:{hero:[-.2,5.2],suit1:[2.2,6],fan1:[-2.4,6],fan2:[2.8,6.3]},flip:{suit1:true,fan2:true}},
+ office:{set:'office',def:['hero'],at:{hero:[-1.2,5.2]},flip:{}},
+ hall:{set:'hallway',def:['hero','mara'],at:{hero:[-1.3,5.3],mara:[1.4,5.7]},flip:{mara:true}},
+ alley:{set:'alley',def:['hero','mara'],at:{hero:[-1.3,5.3],mara:[1.3,5.6]},flip:{mara:true}},
+ stage:{set:'concertStage',def:['mara'],at:{mara:[0,7.2],hero:[-2.4,4.6]},flip:{}},
+ seats:{set:'assembly',def:['hero'],at:{hero:[-.6,4.8]},flip:{}},
+ bedroom:{set:'bedroom',def:['hero'],at:{hero:[-.4,5.2]},flip:{}},
+ street:{set:'streetDay',def:['hero'],at:{hero:[-.6,5],girl:[1.6,5.6],dad:[2.6,6],woman:[2.2,5.4]},flip:{girl:true,dad:true,woman:true}},
+ night:{set:'cityNight',def:['hero'],at:{hero:[-.6,5.1],woman:[2.2,5.6]},flip:{woman:true}},
+};
+module.exports={CH,SC};
