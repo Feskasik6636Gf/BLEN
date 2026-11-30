@@ -4,6 +4,8 @@ on:
   push:
     branches: [claude/kuuu-6a3imj]
     paths: [.github/workflows/render-ochered.yml]
+permissions:
+  contents: write
 jobs:
   chunks:
     runs-on: ubuntu-latest
@@ -65,3 +67,13 @@ jobs:
           path: |
             ochered/remotion/out/Ochered.mp4
             ochered/remotion/out/Ochered_720p.mp4
+      - name: Commit result to branch
+        working-directory: .
+        run: |
+          mkdir -p ochered/render
+          cp ochered/remotion/out/Ochered.mp4 ochered/remotion/out/Ochered_720p.mp4 ochered/render/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f ochered/render
+          git commit -m "Готовый ролик «Очередь» (рендер GitHub Actions)"
+          git push origin HEAD:${{ github.ref_name }}
