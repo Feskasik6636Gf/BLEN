@@ -72,7 +72,7 @@ jobs:
           ( cd chunks && for f in $(ls chunk_*.mp4 | sort); do echo "file '$PWD/$f'"; done ) > list.txt
           mkdir -p final
           if [ -f audio/final_mix.m4a ]; then
-            ffmpeg -y -v error -f concat -safe 0 -i list.txt -i audio/final_mix.m4a -map 0:v -map 1:a -c:v copy -c:a copy -movflags +faststart final/bestiary_immortals.mp4
+            ffmpeg -y -v error -f concat -safe 0 -i list.txt -i audio/final_mix.m4a -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart final/bestiary_immortals.mp4
           else
             ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy -movflags +faststart final/bestiary_immortals.mp4
           fi
