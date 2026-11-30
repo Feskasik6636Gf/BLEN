@@ -1,0 +1,38 @@
+name: assemble-video
+
+# Собирает финальный ролик из УЖЕ отрендеренных видеокусков другого запуска (номер в video/assemble/run_id.txt)
+# и сводит звук скриптом video/tools/mix_audio.py. Срабатывает на изменение video/assemble/**.
+on:
+  push:
+    branches: ['claude/ku-vcpyv0']
+    paths:
+      - 'video/assemble/**'
+      - 'video/tools/assemble.sh'
+      - 'video/tools/mix_audio.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "id=$(cat video/assemble/run_id.txt | tr -d '[:space:]')" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          pattern: chunk-*
+          merge-multiple: true
+          run-id: ${{ steps.r.outputs.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: bash video/tools/assemble.sh parts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alexander-film
+          path: final.mp4
+          retention-days: 14
+          compression-level: 0

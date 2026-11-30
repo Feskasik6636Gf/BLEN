@@ -6,7 +6,10 @@ on:
   push:
     branches: ['claude/ku-vcpyv0']
     paths:
-      - 'video/**'
+      - 'video/src/**'
+      - 'video/public/**'
+      - 'video/remotion.config.ts'
+      - 'video/package-lock.json'
       - '.github/workflows/render-video.yml'
   workflow_dispatch:
 
@@ -75,58 +78,18 @@ jobs:
           retention-days: 3
           compression-level: 0
 
-  audio:
-    needs: plan
+  concat:
+    needs: [plan, video]
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: video/package-lock.json
-      - name: Системные библиотеки для Chromium
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0t64 libasound2t64 libxrandr2 libxkbcommon-x11-0 libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2t64 libatk-bridge2.0-0t64 libpango-1.0-0 libcairo2 || true
-      - name: npm ci
-        working-directory: video
-        run: npm ci --no-audit --no-fund
-      - name: Рендер дорожки звука (голос + музыка + эффекты)
-        working-directory: video
-        run: |
-          mkdir -p out
-          npx remotion render src/index.ts Film out/audio.mp3 --codec=mp3 --audio-bitrate=192k --log=info
-      - uses: actions/upload-artifact@v4
-        with:
-          name: audio
-          path: video/out/audio.mp3
-          retention-days: 3
-
-  concat:
-    needs: [plan, video, audio]
-    runs-on: ubuntu-latest
-    steps:
       - uses: actions/download-artifact@v4
         with:
           path: parts
+          pattern: chunk-*
+          merge-multiple: true
       - name: Склейка и звук
-        run: |
-          ls -R parts | head -60
-          find parts -name 'chunk_*.mp4' | sort > list.txt
-          sed -i "s|^|file '$PWD/|; s|$|'|" list.txt
-          cat list.txt
-          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy video_only.mp4
-          ffmpeg -y -loglevel error -i video_only.mp4 -i parts/audio/audio.mp3 -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest final.mp4
-          ffprobe -v error -show_entries format=duration,size -of default=nw=1 final.mp4
-          # проверка: длительность должна совпасть с расчётной
-          python3 - <<'PY'
-          import subprocess
-          d = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','final.mp4']))
-          print('duration', d)
-          assert d > 600, 'ролик слишком короткий'
-          PY
+        run: bash video/tools/assemble.sh parts
       - uses: actions/upload-artifact@v4
         with:
           name: alexander-film

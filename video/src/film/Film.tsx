@@ -50,6 +50,8 @@ const AMBS = (() => {
   });
 })();
 
+export const AUDIO_PLAN = {sfx: SFX, amb: AMBS, frames: FILM_FRAMES};
+
 export const Film: React.FC = () => {
   const frame = useCurrentFrame();
   let lo = 0, hi = STARTS.length - 1;
