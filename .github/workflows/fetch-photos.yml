@@ -1,0 +1,22 @@
+name: fetch-photos
+# Скачивает фото из Wikimedia Commons по project/photos/final.txt (у раннера свой IP без лимитов) и коммитит их в ветку
+on:
+  push:
+    branches: [claude/ku-8vi5br]
+    paths: ["fetch-trigger.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/ku-8vi5br }
+      - run: mkdir -p film/public/photos && python3 project/photos/fetchp.py
+      - name: Commit photos
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add film/public/photos project/photos/credits.json
+          git commit -m "Add Wikimedia Commons photos (fetched on Actions)" || echo "nothing to commit"
+          git pull --rebase origin claude/ku-8vi5br || true
+          git push origin HEAD:claude/ku-8vi5br
