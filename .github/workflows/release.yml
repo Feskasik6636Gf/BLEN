@@ -1,0 +1,28 @@
+name: release
+on:
+  push:
+    paths: ['release/list.txt']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download finals
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          mkdir -p out
+          while read -r ART RUN; do
+            [ -n "$ART" ] || continue
+            rm -rf dl && gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "$ART" -D dl
+            find dl -name '*.mp4' -exec mv {} out/ \;
+          done < release/list.txt
+          ls -la out
+      - name: create draft release
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          TAG=videos-$(date +%Y%m%d-%H%M)
+          gh release create "$TAG" out/*.mp4 -R "$GITHUB_REPOSITORY" --draft \
+            --target "$GITHUB_SHA" --title "Videos $TAG" --notes "Finished videos"
