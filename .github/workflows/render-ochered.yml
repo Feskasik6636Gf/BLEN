@@ -1,6 +1,9 @@
 name: Render Ochered
 on:
   workflow_dispatch:
+  push:
+    branches: [claude/kuuu-6a3imj]
+    paths: [.github/workflows/render-ochered.yml]
 jobs:
   chunks:
     runs-on: ubuntu-latest
