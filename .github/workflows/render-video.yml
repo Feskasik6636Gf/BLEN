@@ -88,6 +88,8 @@ jobs:
           path: parts
           pattern: chunk-*
           merge-multiple: true
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Склейка и звук
         run: bash video/tools/assemble.sh parts
       - uses: actions/upload-artifact@v4
