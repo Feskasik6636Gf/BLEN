@@ -4,6 +4,7 @@ import {Film, FILM_FRAMES} from './film/Film';
 import {Gallery, GALLERY_FRAMES} from './film/Gallery';
 import {Eras, ERAS_FRAMES} from './film/Eras';
 import {Lab, LAB_FRAMES} from './film/Lab';
+import {Avatar} from './film/Avatar';
 import {loadFonts} from './engine/fonts';
 
 loadFonts();
@@ -14,5 +15,6 @@ export const Root: React.FC = () => (
     <Composition id="Gallery" component={Gallery} durationInFrames={GALLERY_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Eras" component={Eras} durationInFrames={ERAS_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="Lab" component={Lab} durationInFrames={LAB_FRAMES} fps={30} width={1920} height={1080} />
+    <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={1920} height={1080} />
   </>
 );
