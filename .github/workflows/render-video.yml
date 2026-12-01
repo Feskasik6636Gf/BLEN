@@ -6,10 +6,10 @@ on:
   push:
     branches: ['claude/ku-vcpyv0']
     paths:
-      - 'video/src/**'
-      - 'video/public/**'
+      - 'video/src/film/**'
+      - 'video/src/engine/**'
+      - 'video/public/audio/**'
       - 'video/remotion.config.ts'
-      - 'video/package-lock.json'
       - '.github/workflows/render-video.yml'
   workflow_dispatch:
 

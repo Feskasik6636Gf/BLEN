@@ -22,8 +22,10 @@ def put(a, at, gain=1.0, env=None):
     if env is not None: seg = seg * env[: e - s, None]
     out[s:e] += seg
 
-voice = load('public/audio/voice.mp3'); put(voice, 0, 1.0)
-music = load('public/audio/music.mp3')[:N]
+VOICE = sys.argv[3] if len(sys.argv) > 3 else 'public/audio/voice.mp3'
+MUSIC = sys.argv[4] if len(sys.argv) > 4 else 'public/audio/music.mp3'
+voice = load(VOICE); put(voice, 0, 1.0)
+music = load(MUSIC)[:N]
 t = np.arange(len(music)) / FPS / SR * SR  # индекс в кадрах*SR... считаем через секунды
 sec = np.arange(len(music)) / SR
 fin = np.clip(sec / (20 / FPS), 0, 1)

@@ -3,7 +3,7 @@
 set -euo pipefail
 PARTS="$1"
 pip install -q numpy
-(cd video && python3 tools/mix_audio.py assemble/plan.json "$PWD/../mix.wav")
+(cd video && python3 tools/mix_audio.py "${PLAN:-assemble/plan.json}" "$PWD/../mix.wav" "${VOICE:-public/audio/voice.mp3}" "${MUSIC:-public/audio/music.mp3}")
 find "$PARTS" -name 'chunk_*.mp4' | sort > list.txt
 echo "кусков: $(wc -l < list.txt)"
 sed -i "s|^|file '$PWD/|; s|$|'|;" list.txt
