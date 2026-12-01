@@ -8,18 +8,21 @@ from collections import deque
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONT = os.path.join(HERE, 'Fredoka.ttf')
+USE_BALSAMIQ = '--balsamiq' in sys.argv  # Balsamiq Sans Bold: рукописный, широкий
+FONT = os.path.join(HERE, 'BalsamiqSans-Bold.ttf' if USE_BALSAMIQ else 'Fredoka.ttf')
 WG, WD = 640, 85
 
 def font(size, wght=WG, wdth=WD):
-    f = ImageFont.truetype(FONT, size); f.set_variation_by_axes([wght, wdth]); return f
+    f = ImageFont.truetype(FONT, size)
+    if not USE_BALSAMIQ: f.set_variation_by_axes([wght, wdth])
+    return f
 
 def line_img(text, size, seed=1, jit=1.0):
     S = 4; f = font(size * S); rnd = random.Random(seed); parts = []; x = 0
     for ch in text:
         if ch == ' ': x += int(size * S * 0.28); continue
-        bb = f.getbbox(ch); w, h = bb[2] - bb[0], bb[3] - bb[1]; pad = int(size * S * 0.25)
-        im = Image.new('L', (w + 2 * pad, h + 2 * pad), 0); ImageDraw.Draw(im).text((pad - bb[0], pad - bb[1]), ch, font=f, fill=255)
+        bb = f.getbbox(ch); sw = (int(size * S * 0.032) if USE_BALSAMIQ else 0); w, h = bb[2] - bb[0] + 2 * sw, bb[3] - bb[1] + 2 * sw; pad = int(size * S * 0.25)
+        im = Image.new('L', (w + 2 * pad, h + 2 * pad), 0); ImageDraw.Draw(im).text((pad - bb[0] + sw, pad - bb[1] + sw), ch, font=f, fill=255, stroke_width=(int(size * S * 0.032) if USE_BALSAMIQ else 0), stroke_fill=255)
         im = im.rotate(rnd.uniform(-3.5, 3.5) * jit, resample=Image.BICUBIC, expand=True)
         parts.append((im, x, rnd.uniform(-0.03, 0.03) * size * S * jit)); x += w + int(size * S * 0.03)
     Wd = x + int(size * S); Ht = int(size * S * 1.6); out = Image.new('L', (Wd, Ht), 0)
