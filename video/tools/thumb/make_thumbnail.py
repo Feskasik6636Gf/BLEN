@@ -77,7 +77,10 @@ def main():
     l2k = l2.resize((int(l2.width * k), int(l2.height * k)), Image.LANCZOS)
     base.paste((0, 0, 0), (int(cx - l2k.width / 2), int(y1 + l1.height * k + gap)), l2k)
     S = 4; ov = Image.new('L', (W * S, H * S), 0); d = ImageDraw.Draw(ov)
-    pts = bez((1218 * k, 330 * k), (1214 * k, 228 * k), (1085 * k, 168 * k), (918 * k, 214 * k))
+    tx, ty = 918, 214
+    for a in sys.argv:
+        if a.startswith('--tip='): tx, ty = [float(v) for v in a[6:].split(',')]
+    pts = bez((1218 * k, 330 * k), (1214 * k, 228 * k), ((tx + 167) * k, (ty - 46) * k), (tx * k, ty * k))
     rnd = random.Random(7); p1, p2 = rnd.uniform(0, 6), rnd.uniform(0, 6)
     pts = [((x + math.sin(i / 37 + p1) * 1.6) * S, (y + math.sin(i / 29 + p2) * 1.6) * S) for i, (x, y) in enumerate(pts)]
     w = int(8.8 * k * S); r = w // 2; d.line(pts, fill=255, width=w, joint='curve')
