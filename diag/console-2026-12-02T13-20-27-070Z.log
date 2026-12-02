@@ -1,0 +1,3 @@
+[     364ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.googletagmanager.com/gtm.js?id=GTM-NZ9M8LQL:1
+[     487ms] [WARNING] Allow attribute will take precedence over 'allowfullscreen'. @ https://www.gstatic.com/_/mss/boq-labs-ai-sandbox/_/js/k=boq-labs-ai-sandbox.AiSandboxAngularFrontend.en_US._9Gp9COj0-U.2018.O/d=1/excm=_b/ed=1/dg=0/wt=2/ujg=1/rs=APwUF7yiMC2mOnoo5GrPF0WoSOGHIB-Ccg/ee=Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dowIGb:ebZ3mb;lOO0Vd:OTA3Ae/dti=1/m=_b:1425
+[     721ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://ogads-pa.clients6.google.com/$rpc/google.internal.onegoogle.asyncdata.v1.AsyncDataService/GetAsyncData:1
